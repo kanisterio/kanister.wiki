@@ -1,1 +1,1 @@
-Welcome to the kanister wiki!
+Welcome to the Kanister wiki!
