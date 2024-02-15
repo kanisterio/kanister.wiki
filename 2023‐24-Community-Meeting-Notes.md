@@ -11,7 +11,7 @@ TBD
 - Vivek @viveksinghggits
 ## Topics
 ### Community
-Google Doc access for Community Meeting Notes: how to remedy?
+- Google Doc access for Community Meeting Notes: how to remedy?
 Veeam Corporate IT policies: no public read only document, all must be authenticated and then given permissions 
 [Mark Lavi](mailto:mark.lavi@veeam.com) to experiment with: [kanisterio Google Group](https://groups.google.com/u/1/g/kanisterio/members)
 Fallback: Move to GitHub wiki, discussions, markdown in repo?
@@ -21,14 +21,14 @@ Lots in progress, lots of requests for help on OpenSSF+build tasks
 Marketing: asked for white paper publishing on kanister.io
 [Mark Lavi](mailto:mark.lavi@veeam.com) to add gated link
 ### Engineering
-Changelog and Release Notes with Daniil:
+- Changelog and Release Notes with Daniil:
 [RENO Changelog Generation](https://github.com/kanisterio/kanister/discussions/2605) discussion
 [Conventional Commits](https://github.com/kanisterio/kanister/discussions/2582) discussion
 Will lead to updated [contributor](https://github.com/kanisterio/kanister/blob/master/CONTRIBUTING.md) documentation
-CI workflow improvements
+- CI workflow improvements
 Daniil: Rework is done, caching didn’t add much.
-Restic depreciation:
-Done: Official notice in community meeting: deprecating Restic backup functions (restore remains to allow artifact use), next steps: backlog assignment
+- Restic depreciation:
+    - Done: Official notice in community meeting: deprecating Restic backup functions (restore remains to allow artifact use), next steps: backlog assignment
 Vivek: Release should push a notice to Kanister Slack instance, X/Twitter Go Bot Vivek bot details: Feb 16, 2023 last activity, account now inactive?
 Pavan: Kopia Server in Kanister = https://github.com/kanisterio/kanister/pull/2597
 Phase 2 Design in progress: gRPC API with Go invocation to replace Go wrapper around CLI commands
