@@ -1,5 +1,52 @@
 Previous [Kanister Community Meeting Notes](https://docs.google.com/document/d/17LiqwVkeK0MVyfvGwsHPKhaz-nvoaafyAsd7I1R6K3Y/edit#heading=h.c87q82wh5g)
 
+# 2024-02-15
+
+## Recording:
+
+- TBD
+
+## Attendees
+
+- Daniil [@hairyhum](https://www.github.com/hairyhum)
+- Eugen [@e-sumin](https://www.github.com/e-sumin)
+- Vivek [@viveksinghggits](https://www.github.com/viveksinghggits)
+- Mark [@mlavi](https://www.github.com/mlavi)
+
+## Topics
+
+### Community
+- Google Doc access for Community Meeting Notes: how to remedy?
+  	- [Mark](https://www.github.com/mlavi) to experiment with: [kanisterio Google Group](https://groups.google.com/u/1/g/kanisterio/members)
+  	- Fallback: Move to GitHub wiki, discussions, markdown in repo
+
+- Kanister CNCF Sandbox Project [Onboarding Tasks](https://github.com/orgs/kanisterio/projects/2/views/2)
+  	- Progress on GH pages and docs
+  	- OpenSSF+build tasks ([Mark](https://www.github.com/mlavi) has veeam cybersecurity team in sync)
+
+- Kanister will be on KubeCon (project pavillion on Wednesday) [Mark](https://www.github.com/mlavi) to add more info
+
+### Engineering
+
+- Changelog and Release Notes with Daniil:
+  	- [Conventional Commits](https://github.com/kanisterio/kanister/discussions/2582) discussion, WIP on documenting convention: https://github.com/kanisterio/kanister/pull/2645
+  	- [RENO Changelog Generation](https://github.com/kanisterio/kanister/discussions/2605) discussion
+  	- [Daniil](https://www.github.com/hairyhum) add pre-release step to have a check for PRs without release notes
+  	- [Daniil](https://www.github.com/hairyhum) to add reviewers.md file to the repo
+
+- Release should push a notice to Kanister Slack instance, X/Twitter
+  	- [Team] tweet about release when created
+  	- [Vivek](https://www.github.com/viveksinghggits) notify on Slack when release is created
+  	- [Mark](https://www.github.com/mlavi) check other OSS channels to ping
+
+- Pavan: Kopia Server in Kanister = https://github.com/kanisterio/kanister/pull/2597
+  	- In progress, performance to be figured out
+
+#### Triage and review:
+- [Security](https://github.com/kanisterio/kanister/issues?q=is%3Aissue+is%3Aopen+label%3Asecurity+): No change
+- [Bugs](https://github.com/kanisterio/kanister/issues): No change
+- [Discussions](https://github.com/kanisterio/kanister/discussions): No change
+
 # 2024-02-01
 ## Recording
 TBD
