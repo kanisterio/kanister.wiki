@@ -1,10 +1,11 @@
-Previous [Kanister Community Meeting Notes](https://docs.google.com/document/d/17LiqwVkeK0MVyfvGwsHPKhaz-nvoaafyAsd7I1R6K3Y/edit#heading=h.c87q82wh5g)
+Housekeeping:
+- Previous year [Kanister Community Meeting Notes](https://docs.google.com/document/d/17LiqwVkeK0MVyfvGwsHPKhaz-nvoaafyAsd7I1R6K3Y/edit#heading=h.c87q82wh5g)
+- Copy previous meeting notes to carry forward agenda, topics, and update status; remove previously resolved topics.
 
 # 2024-02-15
 
-## Recording:
-
-- TBD
+## Recording
+TBD
 
 ## Attendees
 
@@ -13,9 +14,7 @@ Previous [Kanister Community Meeting Notes](https://docs.google.com/document/d/1
 - Vivek [@viveksinghggits](https://www.github.com/viveksinghggits)
 - Mark [@mlavi](https://www.github.com/mlavi)
 
-## Topics
-
-### Community
+## Community
 - Google Doc access for Community Meeting Notes: how to remedy?
   	- [Mark](https://www.github.com/mlavi) to experiment with: [kanisterio Google Group](https://groups.google.com/u/1/g/kanisterio/members)
   	- Fallback: Move to GitHub wiki, discussions, markdown in repo
@@ -26,7 +25,7 @@ Previous [Kanister Community Meeting Notes](https://docs.google.com/document/d/1
 
 - Kanister will be on KubeCon (project pavillion on Wednesday) [Mark](https://www.github.com/mlavi) to add more info
 
-### Engineering
+## Engineering
 
 - Changelog and Release Notes with Daniil:
   	- [Conventional Commits](https://github.com/kanisterio/kanister/discussions/2582) discussion, WIP on documenting convention: https://github.com/kanisterio/kanister/pull/2645
@@ -42,7 +41,7 @@ Previous [Kanister Community Meeting Notes](https://docs.google.com/document/d/1
 - Pavan: Kopia Server in Kanister = https://github.com/kanisterio/kanister/pull/2597
   	- In progress, performance to be figured out
 
-#### Triage and review:
+## Triage and Review
 - [Security](https://github.com/kanisterio/kanister/issues?q=is%3Aissue+is%3Aopen+label%3Asecurity+): No change
 - [Bugs](https://github.com/kanisterio/kanister/issues): No change
 - [Discussions](https://github.com/kanisterio/kanister/discussions): No change
@@ -50,14 +49,15 @@ Previous [Kanister Community Meeting Notes](https://docs.google.com/document/d/1
 # 2024-02-01
 ## Recording
 TBD
+
 ## Attendees
 - Daniil @hairyhum
 - Eugen @e-sumin
 - Mark @mlavi
 - Pavan @pavannd1
 - Vivek @viveksinghggits
-## Topics
-### Community
+
+## Community
 - Google Doc access for Community Meeting Notes: how to remedy?
 Veeam Corporate IT policies: no public read only document, all must be authenticated and then given permissions 
 [Mark Lavi](mailto:mark.lavi@veeam.com) to experiment with: [kanisterio Google Group](https://groups.google.com/u/1/g/kanisterio/members)
@@ -67,7 +67,7 @@ https://github.com/orgs/kanisterio/projects/2/views/2
 Lots in progress, lots of requests for help on OpenSSF+build tasks
 Marketing: asked for white paper publishing on kanister.io
 [Mark Lavi](mailto:mark.lavi@veeam.com) to add gated link
-### Engineering
+## Engineering
 - Changelog and Release Notes with Daniil:
 [RENO Changelog Generation](https://github.com/kanisterio/kanister/discussions/2605) discussion
 [Conventional Commits](https://github.com/kanisterio/kanister/discussions/2582) discussion
@@ -90,21 +90,17 @@ Added to CNCF Onboarding project
 
 # 2024-01-04
 
-## Recording:
-
+## Recording
 - TBD
 
 ## Attendees
-
 - Pavan @pavannd1
 - Prasad @PrasadG193
 - Mark @mlavi
 - Eugen
 - Vivek @viveksinghggits
 
-## Topics
-
-### Community
+## Community
 
 - Kanister CNCF Sandbox Project [Onboarding Tasks](https://github.com/cncf/toc/issues/1172): @mlavi to create GitHub issues
   - Pavan submitted: Project Pavilion form for KubeCon Paris
@@ -119,7 +115,7 @@ Added to CNCF Onboarding project
   - Kanister governance: private branch incoming
   - Marketing: asked for white paper publishing on kanister.io
 
-### Engineering
+## Engineering
 
   - Changelog and Release Notes:
     - We agreed that it’s different from changelog and needs to be worked on, Daniil will investigate.
@@ -151,21 +147,17 @@ Added to CNCF Onboarding project
 
 # 2023-12-21
 
-## Recording:
-
+## Recording
 - TBD
 
 ## Attendees
-
 - Daniil @hairyhum
 - Pavan @pavannd1
 - Prasad @PrasadG193
 - Mark @mlavi
 - Vivek @viveksinghggits
 
-## Topics
-
-### Community
+## Community
 
 - Kanister CNCF Sandbox Project [Onboarding Tasks](https://github.com/cncf/toc/issues/1172): @mlavi to create GitHub issues
   - Pavan submitted: Project Pavilion form for KubeCon Paris
@@ -179,7 +171,7 @@ Added to CNCF Onboarding project
   - Kanister governance: private branch incoming
   - Marketing: asked for white paper publishing on kanister.io
 
-### Engineering
+## Engineering
 
   - Changelog and Release Notes:
     - We agreed that it’s different from changelog and needs to be worked on, Daniil will investigate.
@@ -216,20 +208,16 @@ Added to CNCF Onboarding project
 
 # 2023-12-07
 
-## Recording:
-
+## Recording
 - TBD
 
 ## Attendees
-
 - Daniil @hairyhum
 - Eugene @e-sumin
 - Pavan @pavannd1
 - Mark @mlavi
 
-## Topics
-
-### Community
+## Community
 
 - Google Doc access: how to remedy? Mark captures these notes until we resolve. 
 - CNCF Webinar 2023-12-05: [Protect Your Stateful Kubernetes Workloads with Kanister](https://community.cncf.io/events/details/cncf-cncf-online-programs-presents-cncf-live-webinar-protect-your-stateful-kubernetes-workloads-with-kanister/)
@@ -240,7 +228,7 @@ Added to CNCF Onboarding project
     - Kanister governance: @mlavi PR from private branch
   - Marketing: @mlavi asked for white paper publishing on kanister.io: no update
 
-### Engineering
+## Engineering
 
   - Changelog and Release Notes:
     - We agreed that it’s different from changelog and needs to be worked on, but assign this to someone.
