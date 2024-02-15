@@ -17,13 +17,16 @@ TBD
 ## Community
 - Google Doc access for Community Meeting Notes: how to remedy?
   	- [Mark](https://www.github.com/mlavi) to experiment with: [kanisterio Google Group](https://groups.google.com/u/1/g/kanisterio/members)
-  	- Fallback: Move to GitHub wiki, discussions, markdown in repo
+  	- Fallback: Moved to GitHub wiki
 
 - Kanister CNCF Sandbox Project [Onboarding Tasks](https://github.com/orgs/kanisterio/projects/2/views/2)
-  	- Progress on GH pages and docs
-  	- OpenSSF+build tasks ([Mark](https://www.github.com/mlavi) has veeam cybersecurity team in sync)
-
-- Kanister will be on KubeCon (project pavillion on Wednesday) [Mark](https://www.github.com/mlavi) to add more info
+  	- Progress on GH pages and docs, will check with Veeam Legal on status of agreement
+  	- OpenSSF+build tasks ([Mark](https://www.github.com/mlavi) has Veeam cybersecurity team in sync)
+- Next month, there will be multiple KubeCon opportunities around Kanister!
+  - Veeam is a Silver member of the CNCF, a Gold Sponsor of [KubeCon + CloudNativeCon Europe in Paris from March 19 – 22](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/), and the original [Kanister.io](http://kanister.io/) contributor.
+  - The [Kanister.io](http://kanister.io/) booth in the CNCF Project Pavilion is open on Wednesday from 10:45 am to 3:00 pm
+  - Stop by Veeam’s booth (E11) for in-person Kanister demonstrations
+  - The [Data on Kubernetes Community Day](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/data-on-kubernetes-day/) co-located event on Tuesday to discuss persistent workload challenges and developments
 
 ## Engineering
 
@@ -59,34 +62,35 @@ TBD
 
 ## Community
 - Google Doc access for Community Meeting Notes: how to remedy?
-Veeam Corporate IT policies: no public read only document, all must be authenticated and then given permissions 
-[Mark Lavi](mailto:mark.lavi@veeam.com) to experiment with: [kanisterio Google Group](https://groups.google.com/u/1/g/kanisterio/members)
-Fallback: Move to GitHub wiki, discussions, markdown in repo?
-Kanister CNCF Sandbox Project[ Onboarding Tasks](https://github.com/cncf/toc/issues/1172)
-https://github.com/orgs/kanisterio/projects/2/views/2
-Lots in progress, lots of requests for help on OpenSSF+build tasks
-Marketing: asked for white paper publishing on kanister.io
-[Mark Lavi](mailto:mark.lavi@veeam.com) to add gated link
+  - Veeam Corporate IT policies: no public read only document, all must be authenticated and then given permissions 
+  - [Mark Lavi](mailto:mark.lavi@veeam.com) to experiment with: [kanisterio Google Group](https://groups.google.com/u/1/g/kanisterio/members)
+  - Fallback: Move to GitHub wiki, discussions, markdown in repo?
+- Kanister CNCF Sandbox Project[ Onboarding Tasks](https://github.com/cncf/toc/issues/1172)
+  - Lots in progress, lots of requests for help on OpenSSF+build tasks
+  - Marketing: asked for white paper publishing on kanister.io
+    - [Mark Lavi](mailto:mark.lavi@veeam.com) to add gated link
+
 ## Engineering
 - Changelog and Release Notes with Daniil:
-[RENO Changelog Generation](https://github.com/kanisterio/kanister/discussions/2605) discussion
-[Conventional Commits](https://github.com/kanisterio/kanister/discussions/2582) discussion
-Will lead to updated [contributor](https://github.com/kanisterio/kanister/blob/master/CONTRIBUTING.md) documentation
+  - [RENO Changelog Generation](https://github.com/kanisterio/kanister/discussions/2605) discussion
+  - [Conventional Commits](https://github.com/kanisterio/kanister/discussions/2582) discussion
+  - Will lead to updated [contributor](https://github.com/kanisterio/kanister/blob/master/CONTRIBUTING.md) documentation
 - CI workflow improvements
-Daniil: Rework is done, caching didn’t add much.
+  - Daniil: Rework is done, caching didn’t add much.
 - Restic depreciation:
     - Done: Official notice in community meeting: deprecating Restic backup functions (restore remains to allow artifact use), next steps: backlog assignment
-Vivek: Release should push a notice to Kanister Slack instance, X/Twitter Go Bot Vivek bot details: Feb 16, 2023 last activity, account now inactive?
-Pavan: Kopia Server in Kanister = https://github.com/kanisterio/kanister/pull/2597
-Phase 2 Design in progress: gRPC API with Go invocation to replace Go wrapper around CLI commands
-Triage and review:
-[Security](https://github.com/kanisterio/kanister/issues?q=is%3Aissue+is%3Aopen+label%3Asecurity+): Reviewed all 5
-[Bug](https://github.com/kanisterio/kanister/issues)s: Reviewed
-Idea: discussion triage
-No progress:
-Upgrade GH Projects from v1 to 2 and amend release process to use
-[Examples](https://github.com/kanisterio/kanister/tree/master/examples) blueprints directory:[ https://github.com/kanisterio/kanister/issues/2212](https://github.com/kanisterio/kanister/issues/2212) = Blueprint reorganization and support
-Added to CNCF Onboarding project
+- Vivek: Release should push a notice to Kanister Slack instance, X/Twitter Go Bot Vivek bot details: Feb 16, 2023 last activity, account now inactive?
+- Pavan: Kopia Server in Kanister = https://github.com/kanisterio/kanister/pull/2597
+  - Phase 2 Design in progress: gRPC API with Go invocation to replace Go wrapper around CLI commands
+
+## Triage and Review
+- [Security](https://github.com/kanisterio/kanister/issues?q=is%3Aissue+is%3Aopen+label%3Asecurity+): Reviewed all 5
+- [Bug](https://github.com/kanisterio/kanister/issues)s: Reviewed
+- Idea: discussion triage
+- No progress:
+  - Upgrade GH Projects from v1 to 2 and amend release process to use
+  - [Examples](https://github.com/kanisterio/kanister/tree/master/examples) blueprints directory:[ https://github.com/kanisterio/kanister/issues/2212](https://github.com/kanisterio/kanister/issues/2212) = Blueprint reorganization and support
+    - Added to CNCF Onboarding project
 
 # 2024-01-04
 
@@ -133,9 +137,6 @@ Added to CNCF Onboarding project
   - Restic depreciation: how to inform the community?
     - Official notice in community meeting: deprecating Restic backup functions (restore remains to allow artifact use)
     - We need to assign remaining work (alternate Kopia functionality), create an issue and assign to ?
-- [Bug triage/review](https://github.com/kanisterio/kanister/issues)
-  - Feature request: application mobility for Kanister
-      - https://github.com/kanisterio/kanister/discussions/2519 = discussion for the design proposal and community engagement
 - No progress:
   - Upgrade GH Projects from v1 to 2 and amend release process to use
     - Release should push a notice to Kanister Slack instance, X/Twitter Go Bot (Vivek to check the bot details)?
@@ -144,6 +145,9 @@ Added to CNCF Onboarding project
     - Decision to move to own blueprint repo
   - Kopia Server in Kanister:
     - Phase 2 Design in progress: gRPC API with Go invocation to replace Go wrapper around CLI commands
+## [Bug triage/review](https://github.com/kanisterio/kanister/issues)
+  - Feature request: application mobility for Kanister
+      - https://github.com/kanisterio/kanister/discussions/2519 = discussion for the design proposal and community engagement
 
 # 2023-12-21
 
@@ -194,7 +198,8 @@ Added to CNCF Onboarding project
       - https://github.com/kanisterio/kanister/pull/2471
       - https://github.com/kanisterio/kanister/pull/2418
   - New Azure library version: [PR-2368 Merged](https://github.com/kanisterio/kanister/pull/2368)
-- [Bug triage/review](https://github.com/kanisterio/kanister/issues)
+
+## [Bug triage/review](https://github.com/kanisterio/kanister/issues)
   - Feature request: application mobility for Kanister
       - https://github.com/kanisterio/kanister/discussions/2519 = discussion for the design proposal and community engagement
 - No progress:
