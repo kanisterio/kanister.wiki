@@ -1,16 +1,16 @@
 Previous [Kanister Community Meeting Notes](https://docs.google.com/document/d/17LiqwVkeK0MVyfvGwsHPKhaz-nvoaafyAsd7I1R6K3Y/edit#heading=h.c87q82wh5g)
 
-2024-02-01
-Recording
+# 2024-02-01
+## Recording
 TBD
-Attendees
-Daniil @hairyhum
-Eugen @e-sumin
-Mark @mlavi
-Pavan @pavannd1
-Vivek @viveksinghggits
-Topics
-Community
+## Attendees
+- Daniil @hairyhum
+- Eugen @e-sumin
+- Mark @mlavi
+- Pavan @pavannd1
+- Vivek @viveksinghggits
+## Topics
+### Community
 Google Doc access for Community Meeting Notes: how to remedy?
 Veeam Corporate IT policies: no public read only document, all must be authenticated and then given permissions 
 [Mark Lavi](mailto:mark.lavi@veeam.com) to experiment with: [kanisterio Google Group](https://groups.google.com/u/1/g/kanisterio/members)
@@ -20,7 +20,7 @@ https://github.com/orgs/kanisterio/projects/2/views/2
 Lots in progress, lots of requests for help on OpenSSF+build tasks
 Marketing: asked for white paper publishing on kanister.io
 [Mark Lavi](mailto:mark.lavi@veeam.com) to add gated link
-Engineering
+### Engineering
 Changelog and Release Notes with Daniil:
 [RENO Changelog Generation](https://github.com/kanisterio/kanister/discussions/2605) discussion
 [Conventional Commits](https://github.com/kanisterio/kanister/discussions/2582) discussion
