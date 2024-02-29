@@ -37,7 +37,7 @@ TBD
 - Update maintainers in source files to point to centralized maintainers files: [Eugen](https://www.github.com/e-sumin)
   - In Helm charts: copy the list?
 
-- Mark has an article published on kanister [Mark](https://www.github.com/mlavi): to add link
+- [Mark](https://www.github.com/mlavi) had an article published for KubeCon and Kanister: [Making databases agile on Kubernetes: Kanister.io with GitOps](https://tfir.io/making-databases-agile-on-kubernetes-kanister-io-with-gitops/)
 
 ## Engineering
 
