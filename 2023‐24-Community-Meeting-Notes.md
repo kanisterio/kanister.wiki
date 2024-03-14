@@ -1,11 +1,12 @@
 Housekeeping:
-- Previous year [Kanister Community Meeting Notes](https://docs.google.com/document/d/17LiqwVkeK0MVyfvGwsHPKhaz-nvoaafyAsd7I1R6K3Y/edit#heading=h.c87q82wh5g)
+- Previous year [Kanister Community Meeting Notes](https://docs.google.com/document/d/17LiqwVkeK0MVyfvGwsHPKhaz-nvoaafyAsd7I1R6K3Y/edit#heading=h.c87q82wh5g).
 - Copy previous meeting notes to carry forward agenda, topics, and update status; remove previously resolved topics.
 
 # 2024-03-14
 
 ## Recording
-TBD
+[Recording](https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fkasten-io.zoom.us%2Frec%2Fshare%2F2w3e8JrrHEzAaSGxyEh4tjhuEbA12Sp6ioM2c3BDx8yJoQWfN415FfTy4tkkgzup.HlgmAnHiy0y1MoNu&data=05%7C02%7Cpavan.n.devaraj%40veeam.com%7C7aee093be3cc4cd35aea08dc44465a7e%7Cba07baab431b49edadd7cbc3542f5140%7C1%7C0%7C638460316159930304%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=5FFmlMeUtvXdAZTvzzhDt1AV%2BIxsFJcb2y8nvia44Rc%3D&reserved=0)
+Passcode: Cgyd=be2
 
 ## Attendees
 
@@ -17,53 +18,54 @@ TBD
 ## Community
 - Community Meeting Notes: 
   - Current: GitHub wiki
-  - [Mark](https://www.github.com/mlavi) to experiment with: [kanisterio Google Group](https://groups.google.com/u/1/g/kanisterio/members)
+  - [Mark](https://www.github.com/mlavi) to experiment with: [kanisterio Google Group](https://groups.google.com/u/1/g/kanisterio/members).
 
 - Kanister CNCF Sandbox Project [Onboarding Tasks](https://github.com/orgs/kanisterio/projects/2/views/2)
-  - Signed agreement with Veeam Legal team, there is still some process in accepting it on CNCF
-  - Progress on GH pages and docs: no progress so far
-  - OpenSSF+build tasks: [Mark](https://www.github.com/mlavi): catch up with new security team member Philip Silva to get some help
+  - Signed agreement with Veeam Legal team, there is still some process in accepting it on CNCF.
+  - Progress on GH pages and docs: no progress so far.
+  - OpenSSF+build tasks: [Mark](https://www.github.com/mlavi): catch up with new security team member Philip Silva to get some help.
 
-- Next month, there will be multiple KubeCon opportunities around Kanister!
+- Next week, there will be multiple KubeCon opportunities around Kanister!
   - Veeam is a Silver member of the CNCF, a Gold Sponsor of [KubeCon + CloudNativeCon Europe in Paris from March 19 – 22](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/), and the original [Kanister.io](http://kanister.io/) contributor.
-  - The [Kanister.io](http://kanister.io/) booth in the CNCF Project Pavilion is open on Wednesday all day
-  - Stop by Veeam’s booth (E11) for in-person Kanister demonstrations
-  - The [Data on Kubernetes Community Day](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/data-on-kubernetes-day/) co-located event on Tuesday to discuss persistent workload challenges and developments
+  - The [Kanister.io](http://kanister.io/) booth in the CNCF Project Pavilion is open on Wednesday all day.
+  - Stop by Veeam’s booth (E11) for in-person Kanister demonstrations.
+  - The [Data on Kubernetes Community Day](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/data-on-kubernetes-day/) co-located event on Tuesday to discuss persistent workload challenges and developments.
 
-- May 22 2024, KCD NY, Kanister intro talk
+- May 22 2024, KCD NY, Kanister intro talk.
 
-- Update maintainers in source files to point to centralized maintainers files: [Eugen](https://www.github.com/e-sumin)
+- Update maintainers in source files to point to centralized maintainers files: [Eugen](https://www.github.com/e-sumin).
   - In Helm charts: copy the list?
 
 ## Engineering
 
 - Changelog and Release Notes with Daniil:
-  	- [Conventional Commits](https://github.com/kanisterio/kanister/discussions/2582) discussion, WIP on documenting convention: https://github.com/kanisterio/kanister/pull/2645 - merged
-  	- [RENO Changelog Generation](https://github.com/kanisterio/kanister/discussions/2605) discussion
-  	- [Daniil](https://www.github.com/hairyhum) add pre-release step to have a check for PRs without release notes
-  	- [Daniil](https://www.github.com/hairyhum) to add reviewers.md file to the repo
+  	- [Conventional Commits](https://github.com/kanisterio/kanister/discussions/2582) discussion, WIP on documenting convention: https://github.com/kanisterio/kanister/pull/2645 - merged.
+  	- [RENO Changelog Generation](https://github.com/kanisterio/kanister/discussions/2605) discussion.
+  	- [Daniil](https://www.github.com/hairyhum) add pre-release step to have a check for PRs without release notes.
+  	- [Daniil](https://www.github.com/hairyhum) to add reviewers.md file to the repo.
 
-- Release should push a notice to Kanister Slack instance, X/Twitter
-  	- [Team] tweet about release when created: kanisterio account is out of reach, [Mark](https://www.github.com/mlavi) we need to create a new one
-  	- [Vivek](https://www.github.com/viveksinghggits) notify on Slack when release is created
-  	- [Mark](https://www.github.com/mlavi) check other OSS channels to ping (e.g. bluesky, mastodon, linkedin?)
-          - FOSS mastodon: closed community
-          - Main mastodon: [Mark](https://www.github.com/mlavi) to sign up
+- Release should push a notice to Kanister Slack instance, X/Twitter.
+  	- [Team] tweet about release when created: kanisterio account is out of reach, [Mark](https://www.github.com/mlavi) we need to create a new one.
+  	- [Vivek](https://www.github.com/viveksinghggits) notify on Slack when the release is created.
+  	- [Mark](https://www.github.com/mlavi) check other OSS channels to ping (e.g. bluesky, mastodon, LinkedIn?).
+          - FOSS mastodon: closed community.
+          - Main mastodon: [Mark](https://www.github.com/mlavi) to sign up.
 
-- Pavan: Kopia Server in Kanister = https://github.com/kanisterio/kanister/pull/2597
-  - No updates so far
+- Pavan: Kopia Server in Kanister = https://github.com/kanisterio/kanister/pull/2597.
+  - No updates so far.
 
 ## Triage and Review
-- [Security](https://github.com/kanisterio/kanister/issues?q=is%3Aissue+is%3Aopen+label%3Asecurity+): [Daniil](https://www.github.com/hairyhum): to check vulnerability scanner results
- - https://github.com/kanisterio/kanister/issues/2725 - add Philip as a reviewer/assignee to this issue
-- [Bugs](https://github.com/kanisterio/kanister/issues): [Vivek](https://www.github.com/viveksinghggits): to update https://github.com/kanisterio/kanister/issues/2707
-- [Discussions](https://github.com/kanisterio/kanister/discussions): No change
+- [Security](https://github.com/kanisterio/kanister/issues?q=is%3Aissue+is%3Aopen+label%3Asecurity+): [Daniil](https://www.github.com/hairyhum): to check vulnerability scanner results.
+ - https://github.com/kanisterio/kanister/issues/2725 - add Philip as a reviewer/assignee to this issue.
+- [Bugs](https://github.com/kanisterio/kanister/issues): [Vivek](https://www.github.com/viveksinghggits): to update https://github.com/kanisterio/kanister/issues/2707.
+- [Discussions](https://github.com/kanisterio/kanister/discussions): No change.
 
 
 # 2024-02-29
 
 ## Recording
-TBD
+[Recording](https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fkasten-io.zoom.us%2Frec%2Fshare%2Fgbdd9CqbcLCcUX4JYJwlrfWFgKy4E4RgovvcOR7MhFmd57I707k17kdbE5LwNjC4.wAq_7LCImUDCt65F&data=05%7C02%7Cpavan.n.devaraj%40veeam.com%7C9617ed9b7b13454ec58908dc3950549f%7Cba07baab431b49edadd7cbc3542f5140%7C1%7C0%7C638448264388591682%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=0zh7guvbeQJZZTbJIeZ5%2FRukOSeyJe0jZs3rwGmXEfk%3D&reserved=0)
+Passcode: yz24=4&+
 
 ## Attendees
 
