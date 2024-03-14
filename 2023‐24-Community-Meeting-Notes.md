@@ -6,6 +6,7 @@ Housekeeping:
 
 ## Recording
 [Recording](https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fkasten-io.zoom.us%2Frec%2Fshare%2F2w3e8JrrHEzAaSGxyEh4tjhuEbA12Sp6ioM2c3BDx8yJoQWfN415FfTy4tkkgzup.HlgmAnHiy0y1MoNu&data=05%7C02%7Cpavan.n.devaraj%40veeam.com%7C7aee093be3cc4cd35aea08dc44465a7e%7Cba07baab431b49edadd7cbc3542f5140%7C1%7C0%7C638460316159930304%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=5FFmlMeUtvXdAZTvzzhDt1AV%2BIxsFJcb2y8nvia44Rc%3D&reserved=0)
+
 Passcode: Cgyd=be2
 
 ## Attendees
@@ -65,6 +66,7 @@ Passcode: Cgyd=be2
 
 ## Recording
 [Recording](https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fkasten-io.zoom.us%2Frec%2Fshare%2Fgbdd9CqbcLCcUX4JYJwlrfWFgKy4E4RgovvcOR7MhFmd57I707k17kdbE5LwNjC4.wAq_7LCImUDCt65F&data=05%7C02%7Cpavan.n.devaraj%40veeam.com%7C9617ed9b7b13454ec58908dc3950549f%7Cba07baab431b49edadd7cbc3542f5140%7C1%7C0%7C638448264388591682%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=0zh7guvbeQJZZTbJIeZ5%2FRukOSeyJe0jZs3rwGmXEfk%3D&reserved=0)
+
 Passcode: yz24=4&+
 
 ## Attendees
