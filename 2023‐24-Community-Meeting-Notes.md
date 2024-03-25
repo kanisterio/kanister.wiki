@@ -8,6 +8,7 @@ Agenda items:
 - Security: discussion on policies, resources, tasks, assignments: invited Julio and Philip
   - How to privately disclose issues to MAINTAINTERS.md: not actionable right now?
 - Release: RENO changelog requires augmenting release process, move documentation to Wiki?
+- https://github.com/kanisterio/kanister/pull/1968 Kopia
 
 # 2024-03-14
 
