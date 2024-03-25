@@ -2,6 +2,10 @@ Housekeeping:
 - Previous year [Kanister Community Meeting Notes](https://docs.google.com/document/d/17LiqwVkeK0MVyfvGwsHPKhaz-nvoaafyAsd7I1R6K3Y/edit#heading=h.c87q82wh5g).
 - Copy previous meeting notes to carry forward agenda, topics, and update status; remove previously resolved topics.
 
+# 2024-03-28
+
+Agenda item: security discussion with greater team on policies, resources, tasks, assigments
+
 # 2024-03-14
 
 ## Recording
