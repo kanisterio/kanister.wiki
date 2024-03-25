@@ -4,7 +4,9 @@ Housekeeping:
 
 # 2024-03-28
 
-Agenda item: security discussion with greater team on policies, resources, tasks, assigments
+Agenda items:
+- Security: discussion on policies, resources, tasks, assignments: invited Julio and Philip
+- Release: RENO changelog requires augmenting release process, move documentation to Wiki?
 
 # 2024-03-14
 
