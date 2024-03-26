@@ -9,6 +9,7 @@ Agenda items:
   - How to privately disclose issues to MAINTAINTERS.md: not actionable right now?
 - Release: RENO changelog requires augmenting release process, move documentation to Wiki?
 - https://github.com/kanisterio/kanister/pull/1968 Kopia
+- MC: customer use case and challenges
 
 # 2024-03-14
 
