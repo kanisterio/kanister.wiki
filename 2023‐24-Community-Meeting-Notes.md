@@ -33,7 +33,7 @@ Housekeeping:
       - Separate image scanning to critical and non-critical images [Daniil](https://www.github.com/hairyhum)
 
 - May 22 2024, KCD NY, Kanister intro talk.
-- CloudNative security conf [Daniil](https://www.github.com/hairyhum): add more details
+- [CloudNativeSecurityCon North America 2024](https://events.linuxfoundation.org/cloudnativesecuritycon-north-america/): kanister intro talk
 
 - Update maintainers in source files to point to centralized maintainers files: [Eugen](https://www.github.com/e-sumin).
   - In Helm charts: there are emails in helm charts. [Pavan](https://www.github.com/pavannd1) and [Mark](https://www.github.com/mlavi) to check if we can use a group email instead?
