@@ -6,6 +6,8 @@ Housekeeping:
 
 ## Recording
 
+**TODO**
+
 ## Attendees
 
 - Daniil [@hairyhum](https://www.github.com/hairyhum)
