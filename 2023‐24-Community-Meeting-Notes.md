@@ -25,12 +25,14 @@ Housekeeping:
   - [Mark](https://www.github.com/mlavi) to experiment with: [kanisterio Google Group](https://groups.google.com/u/1/g/kanisterio/members).
 
 - Kanister CNCF Sandbox Project [Onboarding Tasks](https://github.com/orgs/kanisterio/projects/2/views/2)
-  - Signed agreement with Veeam Legal team.
+  - Signed agreement with Veeam Legal team; CNCF in process of counter-signing.
   - Progress on GH pages and docs: GH pages website publishing is working
   - OpenSSF+build tasks: [Mark](https://www.github.com/mlavi): https://github.com/kanisterio/kanister/issues/2783 catch up with new security team member Philip Silva to get some help.
     - Security: discussion on policies, resources, tasks, assignments: invited Julio and Philip
       - How to privately disclose issues: https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities/privately-reporting-a-security-vulnerability - enabled, [Mark](https://www.github.com/mlavi): modify the policy doc to mention that
+      - Mark.S points out reporting security issues without requiring a GitHub account would be better for the future.
       - Separate image scanning to critical and non-critical images [Daniil](https://www.github.com/hairyhum)
+      - Julio asks to be a reviewer on our security.md policy updates
 
 - May 22 2024, KCD NY, Kanister intro talk.
 - [CloudNativeSecurityCon North America 2024](https://events.linuxfoundation.org/cloudnativesecuritycon-north-america/): kanister intro talk
