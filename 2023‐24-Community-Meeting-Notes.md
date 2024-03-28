@@ -4,12 +4,66 @@ Housekeeping:
 
 # 2024-03-28
 
+## Recording
+
+## Attendees
+
+- Daniil [@hairyhum](https://www.github.com/hairyhum)
+- Eugen [@e-sumin](https://www.github.com/e-sumin)
+- Vivek [@viveksinghggits](https://www.github.com/viveksinghggits)
+- Mark Lavi [@mlavi](https://www.github.com/mlavi)
+- Philip [@psilva-veeam](https://www.github.com/psilva-veeam)
+- Pavan [@pavannd1](https://www.github.com/pavannd1)
+- Mark Severson [@miquella](https://www.github.com/miquella)
+- Julio [@julio-lopez](https://www.github.com/julio-lopez)
+
+## Community
+- Community Meeting Notes: 
+  - Current: GitHub wiki
+  - [Mark](https://www.github.com/mlavi) to experiment with: [kanisterio Google Group](https://groups.google.com/u/1/g/kanisterio/members).
+
+- Kanister CNCF Sandbox Project [Onboarding Tasks](https://github.com/orgs/kanisterio/projects/2/views/2)
+  - Signed agreement with Veeam Legal team.
+  - Progress on GH pages and docs: GH pages website publishing is working
+  - OpenSSF+build tasks: [Mark](https://www.github.com/mlavi): https://github.com/kanisterio/kanister/issues/2783 catch up with new security team member Philip Silva to get some help.
+    - Security: discussion on policies, resources, tasks, assignments: invited Julio and Philip
+      - How to privately disclose issues: https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities/privately-reporting-a-security-vulnerability - enabled, [Mark](https://www.github.com/mlavi): modify the policy doc to mention that
+      - Separate image scanning to critical and non-critical images [Daniil](https://www.github.com/hairyhum)
+
+- May 22 2024, KCD NY, Kanister intro talk.
+- CloudNative security conf [Daniil](https://www.github.com/hairyhum): add more details
+
+- Update maintainers in source files to point to centralized maintainers files: [Eugen](https://www.github.com/e-sumin).
+  - In Helm charts: there are emails in helm charts. [Pavan](https://www.github.com/pavannd1) and [Mark](https://www.github.com/mlavi) to check if we can use a group email instead?
+
+## Engineering
+
+- Changelog and Release Notes with Daniil:
+  	- [RENO Changelog Generation](https://github.com/kanisterio/kanister/discussions/2605) discussion.
+  	- [Daniil](https://www.github.com/hairyhum) add pre-release step to have a check for PRs without release notes.
+  	- [Daniil](https://www.github.com/hairyhum) to add reviewers.md file to the repo.
+        - Release: RENO changelog requires augmenting release process, move documentation to Wiki?
+
+- Release should push a notice to Kanister Slack instance, X/Twitter.
+  	- [Team] tweet about release when created: kanisterio account is out of reach, [Mark](https://www.github.com/mlavi) we need to create a new one.
+  	- [Vivek](https://www.github.com/viveksinghggits) notify on Slack when the release is created.
+  	- [Mark](https://www.github.com/mlavi) check other OSS channels to ping (e.g. bluesky, mastodon, LinkedIn?).
+          - FOSS mastodon: closed community.
+          - Main mastodon: [Mark](https://www.github.com/mlavi) to sign up.
+
+- Pavan: Kopia Server in Kanister = https://github.com/kanisterio/kanister/pull/2597.
+  - https://github.com/kanisterio/kanister/pull/1968 - we need to find a different owner for this PR
+
+## Triage and Review
+- [Security](https://github.com/kanisterio/kanister/issues?q=is%3Aissue+is%3Aopen+label%3Asecurity+): [Daniil](https://www.github.com/hairyhum): separate release, e2e test, and example images.
+- [Bugs](https://github.com/kanisterio/kanister/issues):
+  [Vivek](https://www.github.com/viveksinghggits): to create an issue to add `--dry-run` support for helm tests  
+- [Discussions](https://github.com/kanisterio/kanister/discussions): No change.
+
+- Reconfigure stale bot to not close accepted issues (e.g. add tags indicating acceptance, assign to someone)
+
 Agenda items:
-- Security: discussion on policies, resources, tasks, assignments: invited Julio and Philip
-  - How to privately disclose issues to MAINTAINTERS.md: not actionable right now?
-- Release: RENO changelog requires augmenting release process, move documentation to Wiki?
-- https://github.com/kanisterio/kanister/pull/1968 Kopia
-- MC: customer use case and challenges
+- Michael Courcy: customer use case and challenges
 
 # 2024-03-14
 
