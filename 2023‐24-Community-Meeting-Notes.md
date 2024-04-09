@@ -9,8 +9,8 @@ Housekeeping:
 
 ## Attendees
 
-## Community
-- MC topic: Kanister adopter request
+Agenda items:
+- Michael Courcy: customer use case and challenges
 
 # 2024-03-28
 
@@ -75,9 +75,6 @@ Housekeeping:
 - [Discussions](https://github.com/kanisterio/kanister/discussions): No change.
 
 - Reconfigure stale bot to not close accepted issues (e.g. add tags indicating acceptance, assign to someone)
-
-Agenda items:
-- Michael Courcy: customer use case and challenges
 
 # 2024-03-14
 
