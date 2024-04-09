@@ -1,6 +1,16 @@
 Housekeeping:
 - Previous year [Kanister Community Meeting Notes](https://docs.google.com/document/d/17LiqwVkeK0MVyfvGwsHPKhaz-nvoaafyAsd7I1R6K3Y/edit#heading=h.c87q82wh5g).
 - Copy previous meeting notes to carry forward agenda, topics, and update status; remove previously resolved topics.
+# 2024-04-11
+
+## Recording
+
+**TODO**
+
+## Attendees
+
+## Community
+- MC topic: Kanister adopter request
 
 # 2024-03-28
 
