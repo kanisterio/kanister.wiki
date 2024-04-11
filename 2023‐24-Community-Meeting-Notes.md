@@ -1,6 +1,14 @@
 Housekeeping:
 - Previous year [Kanister Community Meeting Notes](https://docs.google.com/document/d/17LiqwVkeK0MVyfvGwsHPKhaz-nvoaafyAsd7I1R6K3Y/edit#heading=h.c87q82wh5g).
 - Copy previous meeting notes to carry forward agenda, topics, and update status; remove previously resolved topics.
+
+# 2024-04-25
+
+## Agenda items:
+
+- Update Kanister homepage, docs with first time tutorial
+- Old triage issues
+
 # 2024-04-11
 
 ## Recording
@@ -13,12 +21,62 @@ Housekeeping:
 - Vivek [@viveksinghggits](https://www.github.com/viveksinghggits)
 - Mark Lavi [@mlavi](https://www.github.com/mlavi)
 - Pavan [@pavannd1](https://www.github.com/pavannd1)
+- Prasad Ghangal [@PrasadG193](https://github.com/PrasadG193)
+- Abhijit Mukherjee [@mabhi](https://github.com/mabhi)
 
-Agenda items:
+## Agenda items:
 - Michael Courcy: customer use case and challenges
   - https://www.postgresql.org/docs/current/continuous-archiving.html#BACKUP-LOWLEVEL-BASE-BACKUP
   - KubeOps patch?
-- Update Kanister homepage, docs with first time tutorial
+
+## Community
+
+- Update zoom meeting hosts and links [Pavan]
+
+- Community Meeting Notes: 
+  - Current: GitHub wiki
+  - [Mark] to experiment with: [kanisterio Google Group](https://groups.google.com/u/1/g/kanisterio/members).
+
+- Kanister CNCF Sandbox Project [Onboarding Tasks](https://github.com/orgs/kanisterio/projects/2/views/2)
+  - Signed agreement with Veeam Legal team; CNCF in process of counter-signing.
+  - Progress on GH pages and docs: GH pages website publishing is working
+  - OpenSSF+build tasks: [Mark]: https://github.com/kanisterio/kanister/issues/2783 catch up with new security team member Philip Silva to get some help.
+    - Security: discussion on policies, resources, tasks, assignments: invited Julio and Philip
+      - How to privately disclose issues: https://github.com/kanisterio/kanister/security/advisories 
+        - Mention google group private reporting in security policy [Daniil]
+      - Mark.S points out reporting security issues without requiring a GitHub account would be better for the future.
+      - Separate image scanning to critical and non-critical images [Daniil]
+      - Julio asks to be a reviewer on our security.md policy updates
+
+- May 22 2024, KCD NY, Kanister intro talk.
+- [CloudNativeSecurityCon North America 2024](https://events.linuxfoundation.org/cloudnativesecuritycon-north-america/): kanister intro talk
+
+- Update maintainers in source files to point to centralized maintainers files: [Eugen].
+  - In Helm charts: there are emails in helm charts. [Pavan] and [Mark] to check if we can use a group email kanisterio+managers@googlegroups.com instead?
+
+## Engineering
+
+- Changelog and Release Notes with Daniil:
+  - Reno PR: https://github.com/kanisterio/kanister/pull/2604
+  - Pre-release PR: https://github.com/kanisterio/kanister/pull/2774 example pre-release https://github.com/kanisterio/kanister/pull/2814
+  - Code review guide PR: https://github.com/kanisterio/kanister/pull/2772
+
+- Release should push a notice to Kanister Slack instance, X/Twitter.
+  	- [Team] tweet about release when created: kanisterio account is out of reach, [Mark] we need to create a new one.
+  	- [Vivek] notify on Slack when the release is created.
+  	- [Mark] check other OSS channels to ping (e.g. bluesky, mastodon, LinkedIn?).
+          - FOSS mastodon: closed community.
+          - Main mastodon: [Mark] to sign up.
+        - Post release update to kanisterio google group [Daniil]: update release.md to include that
+
+- Pavan: Kopia Server in Kanister = https://github.com/kanisterio/kanister/pull/2597.
+  - https://github.com/kanisterio/kanister/pull/1968 - we need to find a different owner for this PR
+
+## Triage and Review
+- [Security](https://github.com/kanisterio/kanister/issues?q=is%3Aissue+is%3Aopen+label%3Asecurity+): [Daniil]: separate release, e2e test, and example images.
+- [Bugs](https://github.com/kanisterio/kanister/issues):
+  [Vivek]: answer to https://github.com/kanisterio/kanister/issues/2798 with a workaround and create an issue to describe the workarind in docs
+- [Discussions](https://github.com/kanisterio/kanister/discussions): No change.
 
 # 2024-03-28
 
