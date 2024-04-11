@@ -11,6 +11,7 @@ Housekeeping:
 
 Agenda items:
 - Michael Courcy: customer use case and challenges
+- Update Kanister homepage, docs with first time tutorial
 
 # 2024-03-28
 
