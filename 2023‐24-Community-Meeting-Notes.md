@@ -8,6 +8,11 @@ Housekeeping:
 **TODO**
 
 ## Attendees
+- Daniil [@hairyhum](https://www.github.com/hairyhum)
+- Eugen [@e-sumin](https://www.github.com/e-sumin)
+- Vivek [@viveksinghggits](https://www.github.com/viveksinghggits)
+- Mark Lavi [@mlavi](https://www.github.com/mlavi)
+- Pavan [@pavannd1](https://www.github.com/pavannd1)
 
 Agenda items:
 - Michael Courcy: customer use case and challenges
@@ -22,7 +27,6 @@ Agenda items:
 **TODO**
 
 ## Attendees
-
 - Daniil [@hairyhum](https://www.github.com/hairyhum)
 - Eugen [@e-sumin](https://www.github.com/e-sumin)
 - Vivek [@viveksinghggits](https://www.github.com/viveksinghggits)
