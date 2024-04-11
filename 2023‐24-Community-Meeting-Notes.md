@@ -53,6 +53,7 @@ Housekeeping:
 
 - Update maintainers in source files to point to centralized maintainers files: [Eugen].
   - In Helm charts: there are emails in helm charts. [Pavan] and [Mark] to check if we can use a group email kanisterio+managers@googlegroups.com instead?
+    - kanisterio+managers@googlegroups.com can only be used from within the google group.
 
 ## Engineering
 
