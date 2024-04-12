@@ -11,7 +11,8 @@ Housekeeping:
 
 # 2024-04-11
 
-## Recording
+## [Recording](https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fveeam.zoom.us%2Frec%2Fshare%2FPxeGPPJ-k-uYizEoJhlgIOqn-pipnIZW2GTdigROoJwBzbf39CwahOU6VUK4z-v4.GUQpJStJh9OU_q0K&data=05%7C02%7Cpavan.n.devaraj%40veeam.com%7Cf9069af2478b4321717d08dc5a502e6b%7Cba07baab431b49edadd7cbc3542f5140%7C1%7C0%7C638484547621515958%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=Qp368oFyD9vs2hZu8v0ObKmIe%2BJ861YYkZBnVdrtW%2Fg%3D&reserved=0)
+Passcode: P8!1O^4= 
 
 **TODO**
 
@@ -81,7 +82,8 @@ Housekeeping:
 
 # 2024-03-28
 
-## Recording
+## [Recording](https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fveeam.zoom.us%2Frec%2Fshare%2FpRoGv-ZRn3qCdDrVdWfjwiaqniK30-uaAPE8h59DR4KEhB00jSLAblhr09SrjdSW.FpSp0B1hNxrMraWV&data=05%7C02%7Cpavan.n.devaraj%40veeam.com%7Cf4bb2bfae55c4d946a5f08dc4f4e8ed7%7Cba07baab431b49edadd7cbc3542f5140%7C1%7C0%7C638472446050491355%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=qk3%2F4LDXjZXgzDdrkvWssY7Tepm8ZjUWRncXeKv7oM0%3D&reserved=0)
+Passcode: a99zR0?y
 
 **TODO**
 
