@@ -19,7 +19,8 @@ Housekeeping:
 
 ## Recording
 
-TODO
+[Recording](https://veeam.zoom.us/rec/share/lTyjNVDaUZsK2JgaDZG_o4kvOFsFWfHC2XB1xsVybm4BeY0duoIm0exX5yWEZl8P.O_aAisMg7pZ6pWHR)
+Passcode: +Fk@!x39
 
 ## Attendees
 - Daniil [@hairyhum](https://www.github.com/hairyhum)
