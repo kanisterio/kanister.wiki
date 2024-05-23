@@ -11,7 +11,8 @@ Housekeeping:
 ## Attendees
 - Daniil [@hairyhum](https://www.github.com/hairyhum)
 - Vivek [@viveksinghggits](https://www.github.com/viveksinghggits)
-- Mark @mlavi
+- Mark Lavi [@mlavi](https://www.github.com/mlavi)
+- Pavan [@pavannd1](https://www.github.com/pavannd1)
 
 ## Community
 
