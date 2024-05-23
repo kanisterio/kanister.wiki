@@ -2,6 +2,65 @@ Housekeeping:
 - Previous year [Kanister Community Meeting Notes](https://docs.google.com/document/d/17LiqwVkeK0MVyfvGwsHPKhaz-nvoaafyAsd7I1R6K3Y/edit#heading=h.c87q82wh5g).
 - Copy previous meeting notes to carry forward agenda, topics, and update status; remove previously resolved topics.
 
+# 2024-05-23
+---
+## Recording
+
+[Recording: TBD]
+
+## Attendees
+- Daniil [@hairyhum](https://www.github.com/hairyhum)
+- Vivek [@viveksinghggits](https://www.github.com/viveksinghggits)
+- Mark @mlavi
+
+## Community
+
+- Kanister CNCF Sandbox Project [Onboarding Tasks](https://github.com/orgs/kanisterio/projects/2/views/2)
+  - Signed agreement with Veeam Legal team; CNCF in process of counter-signing.
+  - Progress on GH pages and docs:
+     - GH pages docs publishing is a part of release workflow: still in review, but it is publishing. @mlavi to coordinate with @hairyhum and DNS cutover
+
+  - No progress yet: OpenSSF+build tasks: [Mark]: https://github.com/kanisterio/kanister/issues/2783 catch up with new security team member Philip Silva to get some help.
+    - Security: discussion on policies, resources, tasks, assignments: invited Julio and Philip
+      - How to privately disclose issues: github advisories and google groups are current channels
+      - Separate image scanning to critical and non-critical, unsupported images [Daniil]
+
+- May 22 2024, KCD NY, Kanister intro talk given @hairyhum
+
+- No progress: Update maintainers in source files to point to centralized maintainers files: [Eugen].
+  - Files in the sources updated
+  - In Helm charts: there are emails in helm charts. Google groups alias is not publicly available. 
+    - kanisterio+managers@googlegroups.com can only be used from within the google group.
+    - [Mark] see if we can get a group email outside of google groups for something like maintainers@kanister.io
+
+## Engineering
+
+- Changelog and Release Notes with Daniil: in review
+
+- No progress: Release should push a notice to Kanister Slack instance, X/Twitter.
+  - [Team] tweet about release when created: kanisterio account is out of reach, [Mark] we need to create a new one.
+  - [Vivek] notify on Slack when the release is created (added to GitHub actions in review).
+  - [Mark] check other OSS channels to ping (e.g. bluesky, mastodon, LinkedIn?).
+    - FOSS mastodon: closed community.
+    - Main mastodon: [Mark] to sign up.
+  - Post release update to kanisterio google group
+
+- Pavan: Kopia Server in Kanister = https://github.com/kanisterio/kanister/pull/2597.
+  - https://github.com/kanisterio/kanister/pull/1968 - we need to find a different owner for this PR
+  - This solution is expanding scope to be more generic for data movers
+- Pavan+Daniil: `kanister-tools` development images with `kando` can break testing due to dependencies (released vs. dev)
+  - tag dev images with a SHA, reference them in testing?
+- Pavan: Automerge? depend-a-bot commit title problem, e.g.: https://github.com/kanisterio/kanister/commit/1cf390716ffd20c39ba4716cc224a714463eec7d
+
+## Triage and Review
+- [Security](https://github.com/kanisterio/kanister/issues?q=is%3Aissue+is%3Aopen+label%3Asecurity+):
+  - [Pavan]: retrigger scans now that we've updated dependencies with the recent Kanister release this week
+  - [Daniil]: separate release, e2e test, and example images.
+- [Bugs](https://github.com/kanisterio/kanister/issues): reviewed all triage
+  - Reviewed https://github.com/kanisterio/kanister/issues/1622
+- [Discussions](https://github.com/kanisterio/kanister/discussions): moved.
+
+
 # 2024-05-09
 
 ## Agenda items:
