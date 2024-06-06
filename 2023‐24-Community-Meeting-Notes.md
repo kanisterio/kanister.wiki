@@ -2,6 +2,75 @@ Housekeeping:
 - Previous year [Kanister Community Meeting Notes](https://docs.google.com/document/d/17LiqwVkeK0MVyfvGwsHPKhaz-nvoaafyAsd7I1R6K3Y/edit#heading=h.c87q82wh5g).
 - Copy previous meeting notes to carry forward agenda, topics, and update status; remove previously resolved topics.
 
+# 2024-06-06
+---
+## Recording
+
+[Recording: TBD]
+
+## Attendees
+
+- Daniil [@hairyhum](https://www.github.com/hairyhum)
+- Vivek [@viveksinghggits](https://www.github.com/viveksinghggits)
+- Mark Lavi [@mlavi](https://www.github.com/mlavi)
+- Eugen [@e-sumin](https://www.github.com/e-sumin)
+- Prasad Ghangal [@PrasadG193](https://github.com/PrasadG193)
+
+## Agenda
+
+- Deprecation of `VolumeSnapshot` functions in favour of `CSISnapshot` - [Daniil] to communicate via docs and add to roadmap
+
+## Community
+
+- Kanister CNCF Sandbox Project [Onboarding Tasks](https://github.com/orgs/kanisterio/projects/2/views/2)
+  - Signed agreement with Veeam Legal team; CNCF in process of counter-signing.
+  - Progress on GH pages and docs:
+     - GH pages docs publishing is a part of release workflow: still in review, but it is publishing. @mlavi to coordinate with @hairyhum and DNS cutover https://github.com/kanisterio/kanister/issues/1436
+     - Helm charts and helm index hosting https://github.com/kanisterio/kanister/issues/2924 - Mark to create charts-new.kanister.io and point to the same docs repo, test if helm works this way
+
+  - No progress yet: OpenSSF+build tasks:
+    - Security issues created, [Daniil] to look into them
+    - Separate image scanning to critical and non-critical, unsupported images [Daniil] - in review
+
+- No progress: Update maintainers in source files to point to centralized maintainers files: [Eugen].
+  - In Helm charts: there are emails in helm charts.
+    - Google groups alias is not publicly available: google groups is a no go
+    - [Mark] see if we can get a group email outside of google groups for something like maintainers@kanister.io
+
+## Engineering
+
+- https://github.com/kanisterio/kanister/pull/2903 - [Eugen] to post comment with our proposal on how to address time and log deduplication
+
+- Changelog and Release Notes with Daniil: in review
+
+- No progress: Release should push a notice to Kanister Slack instance, X/Twitter.
+  - [Team] tweet about release when created: kanisterio account is out of reach, [Mark] we need to create a new one.
+  - [Vivek] notify on Slack when the release is created (added to GitHub actions in review).
+  - [Mark] check other OSS channels to ping (e.g. bluesky, mastodon, LinkedIn?).
+    - FOSS mastodon: closed community.
+    - Main mastodon: [Mark] to sign up.
+  - Post release update to kanisterio google group
+
+- Pavan: Kopia Server in Kanister = https://github.com/kanisterio/kanister/pull/2597.
+  - https://github.com/kanisterio/kanister/pull/1968 - we need to find a different owner for this PR
+  - This solution is expanding scope to be more generic for data movers - current focus
+
+- Pavan+Daniil: `kanister-tools` development images with `kando` can break testing due to dependencies (released vs. dev)
+  - tag dev images with a SHA, reference them in testing
+    - Proposal was accepted, Daniil to add a (short) commit sha tag to dev images
+
+- Pavan: Automerge? depend-a-bot commit title problem, e.g.: https://github.com/kanisterio/kanister/commit/1cf390716ffd20c39ba4716cc224a714463eec7d
+  - Was a dependabot bug, resolved
+
+## Triage and Review
+- [Security](https://github.com/kanisterio/kanister/issues?q=is%3Aissue+is%3Aopen+label%3Asecurity+):
+  - [Pavan]: retrigger scans now that we've updated dependencies with the recent Kanister release this week
+  - [Daniil]: separate release, e2e test, and example images. In review
+- [Bugs](https://github.com/kanisterio/kanister/issues): reviewed all triage
+  - [Daniil]: to look into https://github.com/kanisterio/kanister/issues/2921 (add to the roadmap)
+- [Discussions](https://github.com/kanisterio/kanister/discussions): 
+  - [Vivek]: Add https://github.com/kanisterio/kanister/discussions/2922 to the roadmap
+
 # 2024-05-23
 ---
 ## Recording
