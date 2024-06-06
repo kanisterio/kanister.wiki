@@ -6,7 +6,8 @@ Housekeeping:
 ---
 ## Recording
 
-[Recording: TBD]
+Recording: https://veeam.zoom.us/rec/share/OWezD91BW_bQtZw2oG_NeBYd8CD7ePT7-YCzecrO1PCLy6EFu_g7PekZpQb455ST.G97sU0_6k1dLpi5F
+Passcode: Y=8#@@Hk
 
 ## Attendees
 
