@@ -2,6 +2,76 @@ Housekeeping:
 - Previous year [Kanister Community Meeting Notes](https://docs.google.com/document/d/17LiqwVkeK0MVyfvGwsHPKhaz-nvoaafyAsd7I1R6K3Y/edit#heading=h.c87q82wh5g).
 - Copy previous meeting notes to carry forward agenda, topics, and update status; remove previously resolved topics.
 
+# 2024-06-20
+---
+## Recording
+
+## Attendees
+
+- Daniil [@hairyhum](https://www.github.com/hairyhum)
+- Vivek [@viveksinghggits](https://www.github.com/viveksinghggits)
+- Mark Lavi [@mlavi](https://www.github.com/mlavi)
+- Eugen [@e-sumin](https://www.github.com/e-sumin)
+
+
+## Agenda
+
+Security:
+  - Vulnerability reporting process
+  - Vulnerability scanners options (unfixed vulns, gcr.io scanning reports)
+    - Investigate if we can filter specific vulnerabilities which we consider irrelevant [Daniil]
+  - Github Code Scanning Alerts https://github.com/kanisterio/kanister/security/code-scanning
+  - Restic release cycle is behind
+    - Create a vuln report issue to address that [Daniil]
+
+## Community
+
+- Kanister CNCF Sandbox Project [Onboarding Tasks](https://github.com/orgs/kanisterio/projects/2/views/2)
+  - Signed agreement with Veeam Legal team; CNCF in process of counter-signing.
+  - Progress on GH pages and docs:
+     - GH pages docs publishing is a part of release workflow: 
+       - charts-new and docs-new DNS records created
+       - Need to re-publish charts and docs [Daniil]
+     - Helm charts and helm index hosting https://github.com/kanisterio/kanister/issues/2924 
+       - charts-new is created
+
+  - No progress yet: OpenSSF+build tasks:
+    - See security in agenda
+    - Separate image scanning to critical and non-critical, unsupported images [Daniil] - in review
+
+- No progress: Update maintainers in source files to point to centralized maintainers files: [Eugen].
+  - In Helm charts: there are emails in helm charts.
+    - Google groups alias is not publicly available: google groups is a no go
+    - [Mark] see if we can get a group email outside of google groups for something like maintainers@kanister.io
+
+## Engineering
+
+- https://github.com/kanisterio/kanister/pull/2903
+  - [Eugen] to create issue describing our proposed solution
+
+- Changelog and Release Notes with Daniil: in review
+
+- No progress: Release should push a notice to Kanister Slack instance, X/Twitter.
+  - [Team] tweet about release when created: kanisterio account is out of reach, [Mark] we need to create a new one.
+  - [Vivek] notify on Slack when the release is created (added to GitHub actions in review).
+  - [Mark] check other OSS channels to ping (e.g. bluesky, mastodon, LinkedIn?).
+    - FOSS mastodon: closed community.
+    - Main mastodon: [Mark] to sign up.
+  - Post release update to kanisterio google group
+
+- Pavan: Kopia Server in Kanister = https://github.com/kanisterio/kanister/pull/2597.
+  - https://github.com/kanisterio/kanister/pull/1968 - we need to find a different owner for this PR
+  - This solution is expanding scope to be more generic for data movers - current focus [Daniil]
+
+## Triage and Review
+- [Security](https://github.com/kanisterio/kanister/issues?q=is%3Aissue+is%3Aopen+label%3Asecurity+):
+  - [Daniil]: separate release, e2e test, and example images. In review
+- [Github Code Scanning Alerts](https://github.com/kanisterio/kanister/security/code-scanning)
+- [Bugs](https://github.com/kanisterio/kanister/issues): reviewed all triage
+- [Discussions](https://github.com/kanisterio/kanister/discussions): 
+  - [Vivek]: Add https://github.com/kanisterio/kanister/discussions/2922 to the roadmap
+
+
 # 2024-06-06
 ---
 ## Recording
