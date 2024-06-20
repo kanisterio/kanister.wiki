@@ -12,7 +12,7 @@ Housekeeping:
 - Vivek [@viveksinghggits](https://www.github.com/viveksinghggits)
 - Mark Lavi [@mlavi](https://www.github.com/mlavi)
 - Eugen [@e-sumin](https://www.github.com/e-sumin)
-
+- Philip [@psilva-veeam](https://www.github.com/psilva-veeam)
 
 ## Agenda
 
