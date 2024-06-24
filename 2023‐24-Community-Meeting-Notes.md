@@ -5,6 +5,8 @@ Housekeeping:
 # 2024-06-20
 ---
 ## Recording
+https://veeam.zoom.us/rec/share/uvHUCwGrm9TszS5zO6ywzgiJrTfcwRs5JJFfLN8MYxU9RqHu9MnUGqdom4E4Y0Hb.GjKkivL0RDdvy8Ah
+- Passcode: DV*djnc2
 
 ## Attendees
 
