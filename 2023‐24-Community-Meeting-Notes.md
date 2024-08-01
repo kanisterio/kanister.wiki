@@ -6,6 +6,9 @@ Housekeeping:
 ---
 ## Recording
 
+https://veeam.zoom.us/rec/share/SFEzorT--aKqm8Q5njQcdyHEJ1nxIUxsDxEMPJtTeMG9Vt-T6V4SyJAd-hGRvOFV.7goALIg1_-TC0T0x?startTime=1722528002000
+Passcode: kD#b&$s4
+
 ## Attendees
 - Daniil [@hairyhum](https://www.github.com/hairyhum)
 - Vivek [@viveksinghggits](https://www.github.com/viveksinghggits)
