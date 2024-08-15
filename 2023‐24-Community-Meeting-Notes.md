@@ -14,14 +14,11 @@ Housekeeping:
 
 ## Agenda
 
-Log deduplication: https://github.com/kanisterio/kanister/pull/2972
- - [Eugen] - to take over testing
+Log deduplication: https://github.com/kanisterio/kanister/pull/2972 - [Eugen] - to take over testing
 
-Security issue: https://github.com/kanisterio/kanister/security/advisories/GHSA-h27c-6xm3-mcqp#advisory-comment-107410
- - [Daniil] - to look into
+Security issue: https://github.com/kanisterio/kanister/security/advisories/GHSA-h27c-6xm3-mcqp#advisory-comment-107410 - [Daniil] - to look into
 
-Helm chart options: https://github.com/kanisterio/kanister/issues/2999
- - [Eugen] - to share context and more info provided by the reporter
+Helm chart options: https://github.com/kanisterio/kanister/issues/2999 - [Eugen] - to share context and more info provided by the reporter
 
 ## Community
 
