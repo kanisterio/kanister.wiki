@@ -2,6 +2,70 @@ Housekeeping:
 - Previous year [Kanister Community Meeting Notes](https://docs.google.com/document/d/17LiqwVkeK0MVyfvGwsHPKhaz-nvoaafyAsd7I1R6K3Y/edit#heading=h.c87q82wh5g).
 - Copy previous meeting notes to carry forward agenda, topics, and update status; remove previously resolved topics.
 
+# 2024-08-15
+---
+## Recording
+
+
+## Attendees
+- Daniil [@hairyhum](https://www.github.com/hairyhum)
+- Eugen [@e-sumin](https://www.github.com/e-sumin)
+- Mark Lavi [@mlavi](https://www.github.com/mlavi)
+
+## Agenda
+
+Log deduplication: https://github.com/kanisterio/kanister/pull/2972
+ - [Eugen] - to take over testing
+Security issue: https://github.com/kanisterio/kanister/security/advisories/GHSA-h27c-6xm3-mcqp#advisory-comment-107410
+ - [Daniil] - to look into
+Helm chart options: https://github.com/kanisterio/kanister/issues/2999
+ - [Eugen] - to share context and more info provided by the reporter
+
+## Community
+
+- Kanister CNCF Sandbox Project [Onboarding Tasks](https://github.com/orgs/kanisterio/projects/2/views/2)
+  - Signed agreement with Veeam Legal team; CNCF in process of counter-signing.
+  - Progress on GH pages and docs:
+     - GH pages docs publishing is a part of release workflow: 
+       - charts-new.kanister.io and docs-new.kanister.io DNS records created
+     - Helm charts and helm index hosting https://github.com/kanisterio/kanister/issues/2924 
+       - charts-new is created
+       - Next step: point charts-new to https://docs-new.kanister.io/helm_charts/
+
+  - OpenSSF+build tasks
+    - Some vulnerability tracking requirements are not met (in strict sense)
+
+- No progress: Update maintainers in source files to point to centralized maintainers files: [Eugen].
+  - In Helm charts: there are emails in helm charts.
+    - Google groups alias is not publicly available: google groups is a no go
+    - [Mark] see if we can get a group email outside of google groups for something like maintainers@kanister.io
+
+## Engineering
+
+- Release:
+  Release 0.110.0 was done using new flow
+  - [Daniil] to update release.md to include regenerating changelog
+
+- No progress: Release should push a notice to Kanister Slack instance, X/Twitter.
+  - [Team] tweet about release when created: kanisterio account is out of reach, [Mark] we need to create a new one.
+  - [Vivek] notify on Slack when the release is created (added to GitHub actions in review).
+  - [Mark] check other OSS channels to ping (e.g. bluesky, mastodon, LinkedIn?).
+    - FOSS mastodon: closed community.
+    - Main mastodon: [Mark] to sign up.
+
+- Pavan: Kopia Server in Kanister
+  - In progress [Daniil]: more generic datamover integration design
+
+## Triage and Review
+- [Security](https://github.com/kanisterio/kanister/issues?q=is%3Aissue+is%3Aopen+label%3Asecurity+):
+  - [Daniil] fix/address existing security issues
+- [Github Code Scanning Alerts](https://github.com/kanisterio/kanister/security/code-scanning)
+  - https://github.com/kanisterio/kanister/security/code-scanning/9 [Eugen]
+  - Pinned dependencies [Daniil]
+- [Bugs](https://github.com/kanisterio/kanister/issues): reviewed all triage
+- [Discussions](https://github.com/kanisterio/kanister/discussions)
+
+
 # 2024-08-01
 ---
 ## Recording
