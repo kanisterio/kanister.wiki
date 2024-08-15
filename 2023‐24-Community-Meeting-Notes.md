@@ -5,6 +5,8 @@ Housekeeping:
 # 2024-08-15
 ---
 ## Recording
+https://veeam.zoom.us/rec/share/7q7cq_-9bw6VJQsJe4czibGsPlNmbmf1WzjEn8KhSd05O8Xds0pKQlcJMyNPjJnH.sLxVkIDZ47BdRWLj?startTime=1723737989000
+Passcode: TCh9?RjN
 
 
 ## Attendees
