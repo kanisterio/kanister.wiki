@@ -1,6 +1,6 @@
 Housekeeping:
 - Previous year [Kanister Community Meeting Notes](https://docs.google.com/document/d/17LiqwVkeK0MVyfvGwsHPKhaz-nvoaafyAsd7I1R6K3Y/edit#heading=h.c87q82wh5g).
-- Copy previous meeting notes to carry forward agenda, topics, and update status; remove previously resolved topics.
+- Copy previous meeting notes to carry forward agenda, topics, and update status; remove previously resolved topics. Start recording!
 
 # 2024-09-26
 ---
@@ -8,14 +8,16 @@ Housekeeping:
 
 
 ## Attendees
+- Anish [@anishbista60](https://github.com/anishbista60)
 - Daniil [@hairyhum](https://www.github.com/hairyhum)
-- Vivek [@viveksinghggits](https://www.github.com/viveksinghggits)
+- Eugene [@e-sumin](https://www.github.com/e-sumin)
+- Mark [@mlavi](https://www.github.com/mlavi)
 - Pavan [@pavannd1](https://www.github.com/pavannd1)
-- Anish Bista
-- Eugen Sumin
+- Vivek [@viveksinghggits](https://www.github.com/viveksinghggits)
 
 ## Agenda
-
+- Discussed Hacktoberfest participation: previous attempt had a light response, the submitters were not responsive in review, so it was not productive for the project. We will decline this year.
+- Discussed moving the Roadmap to a GitHub wiki page in order to facilitate updates without the burden of a pull request.
 
 ## Community
 
