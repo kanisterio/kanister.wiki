@@ -5,7 +5,8 @@ Housekeeping:
 # 2024-09-26
 ---
 ## Recording
-
+[Video](https://veeam.zoom.us/rec/share/Qh4IKxc9nR-aYDHx_n3e7pOSUWGIYwsFUuGa1cDKBNqTk_2Xp7oFF6KvzBwK4EEA.20uDx1iFUiFtgdop?startTime=1727366533000)
+Passcode: jE5g@U1&
 
 ## Attendees
 - Anish [@anishbista60](https://github.com/anishbista60)
