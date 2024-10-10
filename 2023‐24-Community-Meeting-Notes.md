@@ -5,6 +5,8 @@ Housekeeping:
 # 2024-10-10
 ---
 ## Recording
+[Video](https://veeam.zoom.us/rec/share/u0ctjnggV5zgLgOIOm1ixlXoCswp-u4hyX-tJJ9BoF-nDh1wAWdR_I8J_fgRVJXX.3z0kQhtEgMTH0CRD?startTime=1728576242000)
+Passcode: =+LTLpP2
 
 TODO
 
