@@ -2,6 +2,64 @@ Housekeeping:
 - Previous year [Kanister Community Meeting Notes](https://docs.google.com/document/d/17LiqwVkeK0MVyfvGwsHPKhaz-nvoaafyAsd7I1R6K3Y/edit#heading=h.c87q82wh5g).
 - Copy previous meeting notes to carry forward agenda, topics, and update status; remove previously resolved topics. Start recording!
 
+# 2024-10-10
+---
+## Recording
+
+TODO
+
+## Attendees
+- Daniil [@hairyhum](https://www.github.com/hairyhum)
+- Mark [@mlavi](https://www.github.com/mlavi)
+- Pavan [@pavannd1](https://www.github.com/pavannd1)
+- Vivek [@viveksinghggits](https://www.github.com/viveksinghggits)
+- Aaron [@aaron-kasten](https://github.com/aaron-kasten)
+
+## Agenda
+- Kanx discussion: https://github.com/kanisterio/kanister/pull/2832
+  - Running commands
+  - Storing logs
+
+## Community
+
+- Kanister CNCF Sandbox Project [Onboarding Tasks](https://github.com/orgs/kanisterio/projects/2/views/2)
+  - Signed agreement with Veeam Legal team; CNCF in process of counter-signing.
+  - Progress on GH pages and docs:
+     - GH pages docs publishing is a part of release workflow:
+       - release new version of kanister to refresh docs-new and charts-new
+
+- Update maintainers in source files to point to centralized maintainers files: [Eugen].
+  - In Helm charts: there are emails in helm charts.
+    - [Daniil] request kanister.maintainers@veeam.com - to set up group accounts and give to CNCF
+
+## Engineering
+
+- Consolidating the release note doesn't work well. Features are not just under one feature heading but separate features headings were created. 
+  - Check if it happens again on the next release (will need to add an extra note for that)
+  - [Pavan] after releasing kanister mark https://github.com/kanisterio/kanister/security/advisories/GHSA-h27c-6xm3-mcqp as resolverd
+- Clarify that only committed release notes are built. [Daniil] document that
+
+- No progress: Release should push a notice to Kanister Slack instance, X/Twitter.
+  - [Team] tweet about release when created: kanisterio account is out of reach, [Mark] we need to create a new one.
+  - [Vivek] notify on Slack when the release is created (added to GitHub actions in review).
+  - [Mark] check other OSS channels to ping (e.g. bluesky, mastodon, LinkedIn?).
+    - FOSS mastodon: closed community.
+    - Main mastodon: [Mark] to sign up.
+
+- Kopia Server in Kanister
+  - In progress [Daniil]: more generic datamover integration design
+
+- Contributors Feedback: PR should be encouraged to be broken down into smaller PRs to make review easier.
+
+## Triage and Review
+- [Security](https://github.com/kanisterio/kanister/issues?q=is%3Aissue+is%3Aopen+label%3Asecurity+)
+  - [Daniil] - update pinned kopia version in goreleaser
+- [Github Code Scanning Alerts](https://github.com/kanisterio/kanister/security/code-scanning)
+  - https://github.com/kanisterio/kanister/security/code-scanning/9 [Eugen]
+  - Pinned dependencies [Daniil]
+- [Bugs](https://github.com/kanisterio/kanister/issues): reviewed all triage
+- [Discussions](https://github.com/kanisterio/kanister/discussions)
+
 # 2024-09-26
 ---
 ## Recording
