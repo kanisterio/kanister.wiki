@@ -2,13 +2,66 @@ Housekeeping:
 - Previous year [Kanister Community Meeting Notes](https://docs.google.com/document/d/17LiqwVkeK0MVyfvGwsHPKhaz-nvoaafyAsd7I1R6K3Y/edit#heading=h.c87q82wh5g).
 - Copy previous meeting notes to carry forward agenda, topics, and update status; remove previously resolved topics. Start recording!
 
+# 2024-10-24
+## Recording
+
+
+## Attendees
+- Daniil [@hairyhum](https://www.github.com/hairyhum)
+- Vivek [@viveksinghggits](https://www.github.com/viveksinghggits)
+- Mark [@mlavi](https://www.github.com/mlavi)
+- Pavan [@pavannd1](https://www.github.com/pavannd1)
+
+## Agenda
+
+## Community
+
+- Kanister CNCF Sandbox Project [Onboarding Tasks](https://github.com/orgs/kanisterio/projects/2/views/2)
+  - Fossa license scanning [Daniil]
+  - Communicate emails/contacts to CNCF [Mark]
+  - Signed agreement with Veeam Legal team; CNCF in process of counter-signing.
+  - Progress on GH pages and docs:
+     - [Mark] [Daniil] request a DNS change for docs and charts
+
+- Update maintainers in source files to point to centralized maintainers files: [Eugen].
+  - kanister.maintainers@veeam.com - distribution list
+  - In Helm charts: there are emails in helm charts.
+
+- KubeCon NA 2024 - there will be a Kanister booth in the project pavillion (Wednesday 15:15 - 20:00) 
+
+## Engineering
+
+- Release notes issue was resolved in the last release
+
+- No progress: Release should push a notice to Kanister Slack instance, X/Twitter.
+  - [Team] tweet about release when created: kanisterio account is out of reach, [Mark] we need to create a new one.
+  - [Vivek] notify on Slack when the release is created (added to GitHub actions in review).
+  - [Mark] check other OSS channels to ping (e.g. bluesky, mastodon, LinkedIn?).
+    - FOSS mastodon: closed community.
+    - Main mastodon: [Mark] to sign up.
+
+- Kopia Server in Kanister
+  - In progress [Daniil]: more generic datamover integration design
+
+- [Daniil] - move roadmap to wiki
+
+## Triage and Review
+- [Security](https://github.com/kanisterio/kanister/issues?q=is%3Aissue+is%3Aopen+label%3Asecurity+)
+  - [Daniil] - re-run and check vuln scanner in main images
+- [Github Code Scanning Alerts](https://github.com/kanisterio/kanister/security/code-scanning)
+  - New issues found by CodeQL [Vivek]
+  - https://github.com/kanisterio/kanister/security/code-scanning/9 [Eugen]
+  - Pinned dependencies [Daniil]
+- [Bugs](https://github.com/kanisterio/kanister/issues): reviewed all triage
+  - [Pavan] comment in https://github.com/kanisterio/kanister/issues/3036 to add more context on cause of high memory usage
+- [Discussions](https://github.com/kanisterio/kanister/discussions)
+
+
 # 2024-10-10
 ---
 ## Recording
 [Video](https://veeam.zoom.us/rec/share/u0ctjnggV5zgLgOIOm1ixlXoCswp-u4hyX-tJJ9BoF-nDh1wAWdR_I8J_fgRVJXX.3z0kQhtEgMTH0CRD?startTime=1728576242000)
 Passcode: =+LTLpP2
-
-TODO
 
 ## Attendees
 - Daniil [@hairyhum](https://www.github.com/hairyhum)
