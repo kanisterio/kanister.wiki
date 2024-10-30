@@ -4,7 +4,8 @@ Housekeeping:
 
 # 2024-10-24
 ## Recording
-
+[Recording](https://veeam.zoom.us/rec/share/wh5rnt5CB6MIgh3CsYRXFhLYB70DH4CUju1__tBAuXxZvQMc_E6MqRrCKCYlXUNv.UYsORjHlpuivIdrZ?startTime=1729785813000)
+Passcode: Bf%!1*wq
 
 ## Attendees
 - Daniil [@hairyhum](https://www.github.com/hairyhum)
