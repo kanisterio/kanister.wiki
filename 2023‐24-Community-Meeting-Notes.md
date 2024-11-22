@@ -6,7 +6,7 @@ Housekeeping:
 
 ## Recording
 
-https://veeam.zoom.us/rec/share/Jsnf26kMfZHTBDcr-VR-Ptq3ppNyTWdRWiXHFHCDWVIHH3M_gfaUBoQ5Ygqeo-jk.cI5Ztww15N6b_S85?startTime=1732208662000
+[Recording](https://veeam.zoom.us/rec/share/Jsnf26kMfZHTBDcr-VR-Ptq3ppNyTWdRWiXHFHCDWVIHH3M_gfaUBoQ5Ygqeo-jk.cI5Ztww15N6b_S85?startTime=1732208662000)
 Passcode: RsUc!N35
 
 ## Attendees
