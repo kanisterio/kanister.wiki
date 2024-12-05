@@ -5,6 +5,8 @@ Housekeeping:
 # 2024-12-05
 
 ## Recording
+[Recording](https://veeam.zoom.us/rec/share/Jfenl0T7QVYV66erUzv4GJd_HyPLPVoRFyFSeTTCOa9Wy3aigJ4mjfa0sxr1kgSx.pR02-E1BnMO9kLly?startTime=1733418507000)
+Passcode: 8$cwjy2k
 
 ## Attendees
 
