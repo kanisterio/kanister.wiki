@@ -2,6 +2,72 @@ Housekeeping:
 - Previous year [Kanister Community Meeting Notes](https://docs.google.com/document/d/17LiqwVkeK0MVyfvGwsHPKhaz-nvoaafyAsd7I1R6K3Y/edit#heading=h.c87q82wh5g).
 - Copy previous meeting notes to carry forward agenda, topics, and update status; remove previously resolved topics. Start recording!
 
+# 2024-12-05
+
+## Recording
+
+## Attendees
+
+- Daniil [@hairyhum](https://www.github.com/hairyhum)
+- Mark [@mlavi](https://www.github.com/mlavi)
+- Vivek [@viveksinghggits](https://www.github.com/viveksinghggits)
+- Pavan [@pavannd1](https://www.github.com/pavannd1)
+- Ansh
+
+## Agenda
+
+- PG backup start/stop for pgdump in blueprints [Daniil] - take a look in the blueprints rework
+
+## Community
+
+- Working on timezones for community meeting [Mark]
+- Snyk integration [Pavan, Daniil]
+  - License scanning is up ([Daniil] verify that)
+  - Code scanning is up
+  - [Pavan] add badge(s) to readme
+
+- Kanister CNCF Sandbox Project [Onboarding Tasks](https://github.com/orgs/kanisterio/projects/2/views/2)
+  - Signed agreement with Veeam Legal team; CNCF in process of counter-signing. [Mark] - get confirmation
+  - DCO enabled - all commits need `-s` now
+
+- Old helm chart versions lifecycle 
+  - Remove helm_index from release artifacts PR: https://github.com/kanisterio/kanister/pull/3260 [Pavan, Mark]: review required
+  - Preserve 18 months of archives in the github pages repo: PR https://github.com/kanisterio/kanister-charts/pull/2 [Mark] - notify when it's ok to merge
+  - Announce cleanup [Mark]
+
+- Tag kanister code with golang semver format
+  - Pre-release tags break semver in go packages, we shouldn't do that
+  - We can still tag releases
+
+- Update maintainers in source files to point to centralized maintainers files: [Vivek]
+  - kanister.maintainers@veeam.com - distribution list
+  - In Helm charts: there are emails in helm charts
+
+- Kanister.io talk accepted to SCaLEx22 (march 2025)
+
+## Engineering
+
+- No progress: Release should push a notice to Kanister Slack instance, X/Twitter.
+  - [Team] tweet about release when created: kanisterio account is out of reach, [Mark] we need to create a new one.
+  - [Vivek] notify on Slack when the release is created (added to GitHub actions in review).
+  - [Mark] check other OSS channels to ping (e.g. bluesky, mastodon, LinkedIn?).
+    - FOSS mastodon: closed community.
+    - Main mastodon: [Mark] to sign up.
+
+- Kopia Server in Kanister
+  - In progress [Daniil]: more generic datamover integration design
+
+## Triage and Review
+- [Security](https://github.com/kanisterio/kanister/issues?q=is%3Aissue+is%3Aopen+label%3Asecurity+)
+- [Github Code Scanning Alerts](https://github.com/kanisterio/kanister/security/code-scanning)
+  - Pinned dependencies [Daniil]
+  - Potentially unsafe quoting: fixed
+- [Bugs](https://github.com/kanisterio/kanister/issues): reviewed all triage
+  - Pavan commented in https://github.com/kanisterio/kanister/issues/3036 to add more context on cause of high memory usage
+- [Discussions](https://github.com/kanisterio/kanister/discussions)
+- [Snyk scanning] [Pavan] - add link to scanner
+
+
 # 2024-11-21
 
 ## Recording
@@ -66,6 +132,7 @@ Passcode: RsUc!N35
 - [Bugs](https://github.com/kanisterio/kanister/issues): reviewed all triage
   - [Pavan] comment in https://github.com/kanisterio/kanister/issues/3036 to add more context on cause of high memory usage
 - [Discussions](https://github.com/kanisterio/kanister/discussions)
+
 
 # 2024-10-24
 ## Recording
