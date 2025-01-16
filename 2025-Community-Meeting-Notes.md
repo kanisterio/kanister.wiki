@@ -1,0 +1,69 @@
+Housekeeping:
+- Previous year [Kanister Community Meeting Notes](https://github.com/kanisterio/kanister/wiki/2023%E2%80%9024-Community-Meeting-Notes).
+- Copy previous meeting notes to carry forward agenda, topics, and update status; remove previously resolved topics. Start recording!
+
+# 2025-01-16
+
+## Recording
+
+
+## Attendees
+
+- Daniil [@hairyhum](https://www.github.com/hairyhum)
+- Vivek [@viveksinghggits](https://www.github.com/viveksinghggits)
+
+## Agenda
+
+- Copyrights [daniil] take over https://github.com/kanisterio/kanister/pull/3315/files
+- Roadmap review
+- deprecating VolumeSnapshot functions PR [vivek] review https://github.com/kanisterio/kanister/pull/2929
+
+## Community
+
+- Working on timezones for community meeting [Mark]
+- Snyk integration [Pavan, Daniil]
+  - [Pavan] add badge(s) to readme
+
+- Kanister CNCF Sandbox Project [Onboarding Tasks](https://github.com/orgs/kanisterio/projects/2/views/2)
+  - Signed agreement with Veeam Legal team; CNCF in process of counter-signing. [Mark] - get confirmation
+
+- Old helm chart versions lifecycle 
+  - Old charts are removed from the main index
+  - Archive exists, but will be deleted in the future (we will need to make an announcement about that)
+
+- Tag kanister code with golang semver format
+  - Not pursuing that
+  - Some scanners still detect issue, but there is no clear way to fix that
+
+- Update maintainers in source files to point to centralized maintainers files: [Vivek]
+  - kanister.maintainers@veeam.com - distribution list
+  - In Helm charts: there are emails in helm charts
+  - All done
+
+- Kanister.io talk accepted to SCaLEx22 (march 2025)
+
+- Kanister slack migration to CNCF [Daniil, Mark]
+
+## Engineering
+
+- No progress: Release should push a notice to Kanister Slack instance, X/Twitter.
+  - [Team] tweet about release when created: kanisterio account is out of reach, [Mark] we need to create a new one.
+  - [Vivek] notify on Slack when the release is created (added to GitHub actions in review).
+  - [Mark] check other OSS channels to ping (e.g. bluesky, mastodon, LinkedIn?).
+    - FOSS mastodon: closed community.
+    - Main mastodon: [Mark] to sign up.
+
+- Kopia Server in Kanister
+  - In progress [Daniil]: more generic datamover integration design
+
+- PG backup start/stop for pgdump in blueprints [Daniil] - take a look in the blueprints rework
+
+## Triage and Review
+- [Security](https://github.com/kanisterio/kanister/issues?q=is%3Aissue+is%3Aopen+label%3Asecurity+)
+- [Github Code Scanning Alerts](https://github.com/kanisterio/kanister/security/code-scanning)
+  - Pinned dependencies [Daniil]
+  - https://github.com/kanisterio/kanister/security/code-scanning/224 - [Daniil] ask Aaron to take a look
+- [Bugs](https://github.com/kanisterio/kanister/issues): reviewed all triage
+  - Pavan commented in https://github.com/kanisterio/kanister/issues/3036 to add more context on cause of high memory usage
+- [Discussions](https://github.com/kanisterio/kanister/discussions)
+- [Snyk scanning] [Pavan] - add link to scanner
