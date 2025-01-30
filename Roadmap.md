@@ -17,26 +17,27 @@ Please join the Kanister community to give feedback on the roadmap
 ## Development Work
 
 ### Prioritized (Doing):
-1. Fork block storage functions, deprecate unused Kanister code
-1. Kopia.io Repository Controller with a CR to control the lifecycle of a Kopia Repository Server
-1. Replace [github.com/pkg/errors](http://github.com/pkg/errors) package with a supported fork = https://github.com/kanisterio/kanister/issues/1838
-1. Release notes
-1. [Adopt OpenSSF Best Practices Badge](https://github.com/kanisterio/kanister/issues/2783)
+1. Datamover abstraction layer and primitives to replace Kopia-specific repository server and functions, @daniil to create/update issue
+1. [ARM support](https://github.com/kanisterio/kanister/issues/2254) it's possible manually, @daniil add missing documentation
 
 ### Backlog: (Ideas and maintenance, unprioritized)
+1. Support for creation of blueprints/actionsets in application namespaces https://github.com/kanisterio/kanister/discussions/2922
+1. [Progress on OpenSSF Best Practices Badge](https://github.com/kanisterio/kanister/issues/2783)
+1. Remove deprecated blockstorage functions after some time https://github.com/kanisterio/kanister/pull/2929
+1. Track parallel running phases https://github.com/kanisterio/kanister/issues/2270
+1. Support for DB operators using S3 as a destination https://github.com/kanisterio/kanister/discussions/2902
 
 #### Discussion and Issues to be created/qualified:
-1. Track and log events triggered by Blueprint Actions: @PrasadG193 to create
-1. Vault integration for Repository Server secrets: @mlavi to create
-1. Deprecate Restic, blocked on Kopia work: @e-sumin to create
+1. Track and log events triggered by Blueprint Actions: @vivek to sync with @PrasadG193 to create
+1. Deprecate Restic, blocked on Kopia work: @daniil to create
 1. Replace http://gopkg.in/check.v1 with a better test framework
-1. Plugability of data mover; S3 and more: GH discussion attempt; add to agenda
-1. App mobility: discussion
+1. App mobility: [discussion](https://github.com/kanisterio/kanister/discussions/2519) 
+1. Hashicorp Vault integration for Repository Server secrets: @mlavi to create
+1. Kubectl plugin for kanctl: discuss pros and cons
 
 #### Existing Requests
-1. [ARM support](https://github.com/kanisterio/kanister/issues/2254)
 1. Generate Kanister controller using KubeBuilder - currently based on Rook operator
   resurrect https://github.com/kanisterio/kanister/issues/193
-1. Merge the Repository controller into the Kanister controller.
-1. Support for creation of blueprints/actionsets in application namespaces https://github.com/kanisterio/kanister/discussions/2922
+1. Make sure Repository Server controller can run from Kanister controller image.
 1. Support iterating over multiple resources with the same function https://github.com/kanisterio/kanister/discussions/3001
+1. Harden RBAC for worker pods https://github.com/kanisterio/kanister/issues/1550
