@@ -41,3 +41,4 @@ Please join the Kanister community to give feedback on the roadmap
 1. Make sure Repository Server controller can run from Kanister controller image.
 1. Support iterating over multiple resources with the same function https://github.com/kanisterio/kanister/discussions/3001
 1. Harden RBAC for worker pods https://github.com/kanisterio/kanister/issues/1550
+1. Update S3 library to address kando memory usage https://github.com/kanisterio/kanister/issues/3036
