@@ -5,7 +5,9 @@ Housekeeping:
 # 2025-01-30
 
 ## Recording
+[https://veeam.zoom.us/rec/share/hTOw76tsDyQepuybwKesuC7ZuehZps5yjFMKnEaJ6q-Wl0pavvbJL5XRLjOY9ywp.DtV55aRo5WIhGMsQ](https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fveeam.zoom.us%2Frec%2Fshare%2FhTOw76tsDyQepuybwKesuC7ZuehZps5yjFMKnEaJ6q-Wl0pavvbJL5XRLjOY9ywp.DtV55aRo5WIhGMsQ&data=05%7C02%7Cpavan.n.devaraj%40veeam.com%7C7f58d08980c948ec702208dd415cca22%7Cba07baab431b49edadd7cbc3542f5140%7C1%7C0%7C638738589035664880%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=zvNKtKdQ2PUCdhftvw8LVwHeJJC8Mf05qRFdG6iMvEo%3D&reserved=0)
 
+Passcode: e?eX%2v&
 
 ## Attendees
 
