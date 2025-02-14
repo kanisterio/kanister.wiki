@@ -54,7 +54,7 @@ Passcode: *y4f7JB?
   - Pinned dependencies [Daniil] - mark example images as "will not fix"
 - [Bugs](https://github.com/kanisterio/kanister/issues): reviewed all triage
 - [Discussions](https://github.com/kanisterio/kanister/discussions)
-- [Snyk scanning] [Pavan] - add link to scanner
+- [Snyk scanning] https://app.snyk.io/org/kanister/reporting
 
 
 # 2025-01-30
