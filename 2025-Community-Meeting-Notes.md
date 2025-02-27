@@ -2,6 +2,55 @@ Housekeeping:
 - Previous year [Kanister Community Meeting Notes](https://github.com/kanisterio/kanister/wiki/2023%E2%80%9024-Community-Meeting-Notes).
 - Copy previous meeting notes to carry forward agenda, topics, and update status; remove previously resolved topics. Start recording!
 
+# 2025-02-27
+
+## Recording
+
+
+## Attendees
+- Daniil [@hairyhum](https://www.github.com/hairyhum)
+- Mark [@mlavi](https://www.github.com/mlavi)
+- Vivek [@viveksinghggits](https://www.github.com/viveksinghggits)
+
+## Agenda
+
+- Roadmap review (in progress)
+  - [Mark, Daniil] review the roadmap
+  - Catalog blueprints, review support for cloud DBs blueprints
+    - Community supported blueprints repo
+  - Session concept as a first-class concept in Kanister (e.g. kopia server, psql_backup_start), [Daniil] - to create discussion
+
+## Community
+
+- Snyk integration [Pavan, Daniil]
+  - No official badge integration
+
+- Kanister CNCF Sandbox Project [Onboarding Tasks](https://github.com/orgs/kanisterio/projects/2/views/2)
+  - Signed agreement with Veeam Legal team; CNCF in process of counter-signing. [Mark] - get confirmation
+
+- Old helm chart versions lifecycle
+  - Archive exists, but will be deleted in the future (we will need to make an announcement about that)
+
+- Kanister.io talk accepted to SCaLEx22 (march 2025)
+  - [Daniil, Mark] - do a work session
+
+- Kanister slack migration to CNCF [Mark]
+
+## Engineering
+
+- [Vivek] add docs section about which images do you need in airgap environments
+
+- No progress: Release should push a notice to Kanister Slack instance, X/Twitter.
+  - [Team] tweet about release when created: kanisterio account is out of reach, [Mark] we need to create a new one.
+  - [Vivek] notify on Slack when the release is created (added to GitHub actions in review).
+  - [Mark] check other OSS channels to ping (e.g. bluesky, mastodon, LinkedIn?).
+    - FOSS mastodon: closed community.
+    - Main mastodon: [Mark] to sign up.
+
+- Datamover Server (replace kopia) in Kanister
+  - In progress [Daniil]: more generic datamover integration design
+
+
 # 2025-02-13
 
 ## Recording
