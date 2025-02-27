@@ -50,6 +50,14 @@ Housekeeping:
 - Datamover Server (replace kopia) in Kanister
   - In progress [Daniil]: more generic datamover integration design
 
+## Triage and Review
+- [Security](https://github.com/kanisterio/kanister/issues?q=is%3Aissue+is%3Aopen+label%3Asecurity+)
+- [Github Code Scanning Alerts](https://github.com/kanisterio/kanister/security/code-scanning)
+  - Pinned dependencies [Daniil] - mark example images as "will not fix"
+- [Bugs](https://github.com/kanisterio/kanister/issues): reviewed all triage
+- [Discussions](https://github.com/kanisterio/kanister/discussions)
+- [Snyk scanning] https://app.snyk.io/org/kanister/reporting
+  - [Daniil, Vivek] - look through snyk reported issues, mark as "will not fix" or make a fix
 
 # 2025-02-13
 
