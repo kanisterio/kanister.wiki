@@ -5,7 +5,8 @@ Housekeeping:
 # 2025-03-13
 
 ## Recording
-
+https://veeam.zoom.us/rec/share/HGuJtltWujiQxSCcRSYziOXqYnTRDk-VdLKq3ce74CilCSiwUxQm_5Sph0SUgqyv.uegyF9dD83PEtyoN?startTime=1741881896000
+Passcode: mx*gT1L2
 
 ## Attendees
 - Daniil [@hairyhum](https://www.github.com/hairyhum)
