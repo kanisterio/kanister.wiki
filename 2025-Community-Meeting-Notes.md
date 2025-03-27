@@ -2,6 +2,68 @@ Housekeeping:
 - Previous year [Kanister Community Meeting Notes](https://github.com/kanisterio/kanister/wiki/2023%E2%80%9024-Community-Meeting-Notes).
 - Copy previous meeting notes to carry forward agenda, topics, and update status; remove previously resolved topics. Start recording!
 
+# 2025-03-27
+
+## Recording
+
+## Attendees
+- Daniil [@hairyhum](https://www.github.com/hairyhum)
+- Shikhar [@Shrekster](https://github.com/Shrekster)
+- Vivek [@viveksinghggits](https://www.github.com/viveksinghggits)
+
+## Agenda
+
+- Roadmap review (in progress)
+  - [Mark, Daniil] review the roadmap - in progress
+  - Catalog blueprints, review support for cloud DBs blueprints
+    - Community supported blueprints repo - CREATED
+
+## Community
+
+- Kanister CNCF Sandbox Project [Onboarding Tasks](https://github.com/orgs/kanisterio/projects/2/views/2)
+  - Signed agreement with Veeam Legal team; CNCF in process of counter-signing. [Mark] - get confirmation
+
+- Old helm chart versions lifecycle
+  - Archive exists, but will be deleted in the future (we will need to make an announcement about that)
+
+- Kanister slack migration to CNCF [Mark] - DONE
+  - Keep kanisterio slack for 90 days since March 18th
+  - Leave a deprecation note on April 18th
+  - Redirect conversations to CNCF kanister channel
+
+- Kanister lightning talk on KubeCon [Mark]
+
+## Engineering
+
+- Release should push a notice to CNCF Slack instance, X/Twitter.
+  - [Daniil] notify on Slack when the release is created (added to GitHub actions in review).
+  - [Team] tweet about release when created: kanisterio account is out of reach, [Mark] we need to create a new one.
+  - [Mark] check other OSS channels to ping (e.g. bluesky, mastodon, LinkedIn?).
+    - FOSS mastodon: closed community.
+    - Main mastodon: [Mark] to sign up.
+
+- Datamover Server (replace kopia) in Kanister
+  - In progress: https://github.com/kanisterio/kanister/pull/3389
+
+- Look into improving RBAC docs to mention worker pod (kubetask) RBAC settings [Vivek] (relates to https://github.com/kanisterio/kanister/issues/1550 https://github.com/kanisterio/kanister/issues/3421)
+
+## Triage and Review
+- [Security](https://github.com/kanisterio/kanister/issues?q=is%3Aissue+is%3Aopen+label%3Asecurity+)
+- [Github Code Scanning Alerts](https://github.com/kanisterio/kanister/security/code-scanning)
+  - Pinned dependencies [Daniil]
+- [Bugs](https://github.com/kanisterio/kanister/issues): 
+  - https://github.com/kanisterio/kanister/issues/3421 [Vivek] - comment and close?
+  - https://github.com/kanisterio/kanister/issues/3417 - [Daniil] - investigate
+  - https://github.com/kanisterio/kanister/issues/2639 - [Daniil] - create follow-up issue
+  - [Daniil] - check the `triage` label job if it's working correctly
+- [Discussions](https://github.com/kanisterio/kanister/discussions)
+- [Snyk scanning] https://app.snyk.io/org/kanister/reporting
+  - [Daniil, Vivek] - look through snyk reported issues, mark as "will not fix" or make a fix for "critical"
+- [Issues in Roadmap review]:
+  - https://github.com/kanisterio/kanister/issues/2921 [Daniil] - check if we still need that in short-term
+  - [Daniil] - move roadmap items to issues (if they don't have issues), mark them as "accepted"
+
+
 # 2025-03-13
 
 ## Recording
