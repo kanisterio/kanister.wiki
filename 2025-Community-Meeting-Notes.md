@@ -5,6 +5,9 @@ Housekeeping:
 # 2025-04-10
 
 ## Recording
+[Video](https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fveeam.zoom.us%2Frec%2Fshare%2FEpTpsQuBiG1bqFkAIejPItSZsXaJt-iRjRG2mt0vVk1oIiemdzbxJxQwuSR-FgQM.sbzBYWj2sdqbeUFQ&data=05%7C02%7Cpavan.n.devaraj%40veeam.com%7Ccb2acc7755f64ac6bd2e08dd784e5423%7Cba07baab431b49edadd7cbc3542f5140%7C1%7C0%7C638799000017814524%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=flx3CYy3Xtnbbv0iN4vY7GogqUSWspiSybTFIcb4JvI%3D&reserved=0)
+
+Passcode: GzdU9RH^
 
 ## Attendees
 - Daniil [@hairyhum](https://www.github.com/hairyhum)
