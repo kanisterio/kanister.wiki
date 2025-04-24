@@ -2,6 +2,61 @@ Housekeeping:
 - Previous year [Kanister Community Meeting Notes](https://github.com/kanisterio/kanister/wiki/2023%E2%80%9024-Community-Meeting-Notes).
 - Copy previous meeting notes to carry forward agenda, topics, and update status; remove previously resolved topics. Start recording!
 
+# 2025-04-24
+
+## Recording
+
+## Attendees
+- Daniil [@hairyhum](https://www.github.com/hairyhum)
+- Shikhar [@Shrekster](https://github.com/Shrekster)
+- Vivek [@viveksinghggits](https://www.github.com/viveksinghggits)
+- Mark [@mlavi](https://www.github.com/mlavi)
+
+## Agenda
+
+- Kanister (pre-)backups to persistent volumes
+  - Publish example working with persistent volume as an intermediate storage volume [Michael Courcy, Daniil]
+  - Publish example using multiple actions for backup to volume and export to object store
+
+## Community
+
+- Kanister CNCF Sandbox Project [Onboarding Tasks](https://github.com/orgs/kanisterio/projects/2/views/2)
+  - Signed agreement with Veeam Legal team; CNCF in process of counter-signing. [Mark] - get confirmation
+
+- Old helm chart versions lifecycle
+  - Archive exists, but will be deleted in the future (we will need to make an announcement about that)
+
+- Kanister slack migration to CNCF [Mark] - DONE
+  - Keep kanisterio slack for 90 days since March 18th
+  - Leave a deprecation note on April 18th [Mark]
+  - Redirect conversations to CNCF kanister channel
+
+## Engineering
+
+- Release should push a notice to CNCF Slack instance, X/Twitter.
+  - [Daniil] notify on Slack when the release is created (added to GitHub actions in review). - IN PROGRESS
+  - [Team] tweet about release when created: kanisterio account is out of reach, [Mark] we need to create a new one.
+  - [Mark] check other OSS channels to ping (e.g. bluesky, mastodon, LinkedIn?).
+    - FOSS mastodon: closed community.
+    - Main mastodon: [Mark] to sign up.
+
+- Datamover Server (replace kopia) in Kanister
+  - In progress: https://github.com/kanisterio/kanister/pull/3389
+  - Implementation is prototyped in private repo
+
+## Triage and Review
+
+- [Security](https://github.com/kanisterio/kanister/issues?q=is%3Aissue+is%3Aopen+label%3Asecurity+)
+- [Github Code Scanning Alerts](https://github.com/kanisterio/kanister/security/code-scanning)
+  - https://github.com/kanisterio/kanister/security/code-scanning/9 - look into fuzzing [Vivek]
+- [Bugs](https://github.com/kanisterio/kanister/issues): 
+  - https://github.com/kanisterio/kanister/pull/2972 - [Daniil] pick up that
+- [Discussions](https://github.com/kanisterio/kanister/discussions)
+- [Snyk scanning] https://app.snyk.io/org/kanister/reporting
+  - [Daniil] - disable security scanning in Snyk and leave only license scanning (see if that could be done)
+- [Issues in Roadmap review]:
+  - [Daniil] - move roadmap items to issues (if they don't have issues), mark them as "accepted"
+
 # 2025-04-10
 
 ## Recording
