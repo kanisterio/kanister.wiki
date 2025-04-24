@@ -6,6 +6,9 @@ Housekeeping:
 
 ## Recording
 
+https://veeam.zoom.us/rec/share/9AmA06zZjU4ZQdIWDpxe4zhCxPLAv2FEH9zCvlCj0pNrIdzgfXEZJjfcv0CS9dmj.niv7erP9nN6E5hOY
+Passcode: lL&KrP65
+
 ## Attendees
 - Daniil [@hairyhum](https://www.github.com/hairyhum)
 - Shikhar [@Shrekster](https://github.com/Shrekster)
