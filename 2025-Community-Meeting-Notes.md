@@ -55,7 +55,7 @@ Passcode: lL&KrP65
 - [Bugs](https://github.com/kanisterio/kanister/issues): 
   - https://github.com/kanisterio/kanister/pull/2972 - [Daniil] pick up that
 - [Discussions](https://github.com/kanisterio/kanister/discussions)
-- [Snyk scanning] https://app.snyk.io/org/kanister/reporting
+- [Snyk scanning] https://app.snyk.io/org/kanister/reporting https://app.snyk.io/org/kanister/reports/licenses
   - [Daniil] - disable security scanning in Snyk and leave only license scanning (see if that could be done)
 - [Issues in Roadmap review]:
   - [Daniil] - move roadmap items to issues (if they don't have issues), mark them as "accepted"
