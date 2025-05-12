@@ -2,6 +2,10 @@ Housekeeping:
 - Previous year [Kanister Community Meeting Notes](https://github.com/kanisterio/kanister/wiki/2023%E2%80%9024-Community-Meeting-Notes).
 - Copy previous meeting notes to carry forward agenda, topics, and update status; remove previously resolved topics. Start recording!
 
+## Agenda
+
+https://lists.cncf.io/g/cncf-kanister-maintainers
+
 # 2025-04-24
 
 ## Recording
