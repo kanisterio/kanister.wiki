@@ -17,7 +17,7 @@ Please join the Kanister community to give feedback on the roadmap
 ## Development Work
 
 ### Prioritized (Doing):
-1. Datamover abstraction layer and primitives to replace Kopia-specific repository server and functions, @daniil to create/update issue
+1. Datamover abstraction layer and primitives to replace Kopia-specific repository server and functions: https://github.com/kanisterio/kanister/issues/3484
 1. [ARM support](https://github.com/kanisterio/kanister/issues/2254) it's possible manually, @daniil add missing documentation
 
 ### Backlog: (Ideas and maintenance, unprioritized)
@@ -29,7 +29,7 @@ Please join the Kanister community to give feedback on the roadmap
 
 #### Discussion and Issues to be created/qualified:
 1. Track and log events triggered by Blueprint Actions: @vivek to sync with @PrasadG193 to create
-1. Deprecate Restic, blocked on Kopia work: @daniil to create
+1. Deprecate Restic, blocked on Kopia work: https://github.com/kanisterio/kanister/issues/3485
 1. Replace http://gopkg.in/check.v1 with a better test framework
 1. App mobility: [discussion](https://github.com/kanisterio/kanister/discussions/2519) 
 1. Hashicorp Vault integration for Repository Server secrets: @mlavi to create
