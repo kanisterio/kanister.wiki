@@ -2,9 +2,81 @@ Housekeeping:
 - Previous year [Kanister Community Meeting Notes](https://github.com/kanisterio/kanister/wiki/2023%E2%80%9024-Community-Meeting-Notes).
 - Copy previous meeting notes to carry forward agenda, topics, and update status; remove previously resolved topics. Start recording!
 
+# 2025-06-05
+
+## Recording
+
+TODO
+
+## Attendees
+- Daniil [@hairyhum](https://www.github.com/hairyhum)
+- Shikhar [@Shrekster](https://github.com/Shrekster)
+- Mark [@mlavi](https://www.github.com/mlavi)
+- Alka [@alka-infracloud](https://github.com/alka-infracloud)
+- Sindri [@andrason](https://github.com/andrason)
+- Abhishek [@abhishekm2610](https://github.com/abhishekm2610)
+- Carl [@carlbraganza](https://github.com/carlbraganza)
+- Rohit [@Rohit-BM18](https://github.com/Rohit-BM18)
+
 ## Agenda
 
-https://lists.cncf.io/g/cncf-kanister-maintainers
+- https://lists.cncf.io/g/cncf-kanister-maintainers - TODO: post community meeting notes
+- Maintainers
+  - Update maintainers.md [Mark, Daniil]
+  - Ensure people are in CNCF sevice desk and mailing list [Mark, Daniil]
+- Next release
+  - Blocker: https://github.com/kanisterio/kanister/pull/3496
+
+## Community
+
+- Kanister CNCF Sandbox Project [Onboarding Tasks](https://github.com/orgs/kanisterio/projects/2/views/2)
+  - Signed agreement with Veeam Legal team; CNCF in process of counter-signing. [Mark] - get confirmation
+  - Slack migration
+  - Domain transfer, website analytics [Mark]
+
+- Old helm chart versions lifecycle
+  - Archive exists, but will be deleted in the future (we will need to make an announcement about that)
+
+- Kanister slack migration to CNCF [Mark] - DONE
+  - Keep kanisterio slack for 90 days since March 18th (next community meeting)
+  - Redirect conversations to CNCF kanister channel
+
+- Refresh community meeting event (zoom meeting) [Mark, Daniil]
+
+## Engineering
+
+- Release should push a notice to CNCF Slack instance, X/Twitter.
+  - [Daniil] notify on Slack when the release is created (added to GitHub actions in review). - GOING TO HAPPEN ON RELEASE
+  - [Team] post release notes in mailing lists
+  - [Team] tweet about release when created: kanisterio account is out of reach, [Mark] we need to create a new one.
+  - [Mark] check other OSS channels to ping (e.g. bluesky, mastodon, LinkedIn?).
+    - FOSS mastodon: closed community.
+    - Main mastodon: [Mark] to sign up.
+
+- Datamover Server (replace kopia) in Kanister
+  - In progress: https://github.com/kanisterio/kanister/pull/3389
+  - Implementation is prototyped in private repo [Daniil] - publish datamover prototype repo
+
+- Radmap items
+
+- Blueprints
+  - Move examples to blueprints repo - IN PROGRESS [Daniil] - create issue/discussion to discuss blueprints
+
+## Triage and Review
+
+- [Security](https://github.com/kanisterio/kanister/issues?q=is%3Aissue+is%3Aopen+label%3Asecurity+)
+  - [Alka] - look into https://github.com/kanisterio/kanister/issues/1550
+- [Github Code Scanning Alerts](https://github.com/kanisterio/kanister/security/code-scanning)
+  - https://github.com/kanisterio/kanister/security/code-scanning/9 - look into fuzzing [Shikhar]
+  - https://github.com/kanisterio/kanister/security/code-scanning/169 - [Daniil] mark as will not fix
+- [Bugs](https://github.com/kanisterio/kanister/issues)
+  - [Rohit] - look into https://github.com/kanisterio/kanister/issues/3036
+- [Discussions](https://github.com/kanisterio/kanister/discussions)
+- [Snyk scanning] https://app.snyk.io/org/kanister/reporting https://app.snyk.io/org/kanister/reports/licenses
+  - [Daniil] - disable security scanning in Snyk and leave only license scanning (see if that could be done)
+    - Not possible with current UI
+- [Issues in Roadmap review]
+
 
 # 2025-04-24
 
