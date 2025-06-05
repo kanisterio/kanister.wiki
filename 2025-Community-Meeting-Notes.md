@@ -6,7 +6,8 @@ Housekeeping:
 
 ## Recording
 
-TODO
+[Link](https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fveeam.zoom.us%2Frec%2Fshare%2FKlsY7C2VhDcXdRIzXNu_kfc5mVlV_4BXwrc4ADKNdvpxVlYbFRgDtUdkRK63xKoi.oUh5jXKZhWAnBX1t&data=05%7C02%7Cpavan.n.devaraj%40veeam.com%7C504ea50bbdf74f9285c208dda457cbcb%7Cba07baab431b49edadd7cbc3542f5140%7C1%7C0%7C638847419199676876%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=vrf5%2Fx8zoF5S1cihzTiCVaEBkxabucdIHpyvUt0nMtg%3D&reserved=0)
+Passcode: 6Qtxpp&y
 
 ## Attendees
 - Daniil [@hairyhum](https://www.github.com/hairyhum)
