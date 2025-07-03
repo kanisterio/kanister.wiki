@@ -2,6 +2,15 @@ Housekeeping:
 - Previous year [Kanister Community Meeting Notes](https://github.com/kanisterio/kanister/wiki/2023%E2%80%9024-Community-Meeting-Notes).
 - Copy previous meeting notes to carry forward agenda, topics, and update status; remove previously resolved topics. Start recording!
 
+## Agenda
+
+- Release notes improvements:
+  - Documentation changes
+  - Dependency version bumps
+  - Separate helm and code changes
+  - Reference merged PR/issue
+  - Release notes validation (copilot?)
+
 # 2025-07-03
 
 ## Recording
