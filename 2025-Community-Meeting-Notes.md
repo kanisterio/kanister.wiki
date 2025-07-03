@@ -6,6 +6,8 @@ Housekeeping:
 
 ## Recording
 
+[Video](https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fveeam.zoom.us%2Frec%2Fshare%2F3KHGdMG0g9iLOaGKZlKRrlbW8Uj4O02LF-3L5-CeicmPJaDPLWX_5knKPPhEToEz.omGuDPxewdgnQbET&data=05%7C02%7Cpavan.n.devaraj%40veeam.com%7Cc10675d5a4fb4fb908ac08ddba51928c%7Cba07baab431b49edadd7cbc3542f5140%7C1%7C0%7C638871581727396069%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=7sgwKIP3jwIoomc8Fy8JDJaZl0zW2mepxGJ0GMGsG0Q%3D&reserved=0)
+Passcode: PZ88t9*!
 
 
 ## Attendees
