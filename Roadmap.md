@@ -34,6 +34,8 @@ Please join the Kanister community to give feedback on the roadmap
 1. App mobility: [discussion](https://github.com/kanisterio/kanister/discussions/2519) 
 1. Hashicorp Vault integration for Repository Server secrets: @mlavi to create
 1. Kubectl plugin for kanctl: discuss pros and cons
+1. Improved output parsing for long running operations
+1. Research PodRunner in context of 2025 Kubernetes batch/job runner facilities
 
 #### Existing Requests
 1. Generate Kanister controller using KubeBuilder - currently based on Rook operator
