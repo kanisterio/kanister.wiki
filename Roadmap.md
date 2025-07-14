@@ -20,6 +20,7 @@ Please join the Kanister community to give feedback on the roadmap
 1. Datamover abstraction layer and primitives to replace Kopia-specific repository server and functions: https://github.com/kanisterio/kanister/issues/3484
 1. [ARM support](https://github.com/kanisterio/kanister/issues/2254) it's possible manually, @daniil add missing documentation
 1. Update S3 library to address kando memory usage https://github.com/kanisterio/kanister/issues/3036
+1. Blueprint examples: repository reorganization and clarify community support
 
 ### Backlog: (Ideas and maintenance, unprioritized)
 1. Support for creation of blueprints/actionsets in application namespaces https://github.com/kanisterio/kanister/discussions/2922
