@@ -2,6 +2,21 @@ Housekeeping:
 - Previous year [Kanister Community Meeting Notes](https://github.com/kanisterio/kanister/wiki/2023%E2%80%9024-Community-Meeting-Notes).
 - Copy previous meeting notes to carry forward agenda, topics, and update status; remove previously resolved topics. Start recording!
 
+# 2025-07-17
+
+## Recording
+
+Link: https://veeam.zoom.us/rec/share/4ttCEBMLZI-R-4VQddE397zzvpCz3sOcQK8z_B-zVfl4Zw3R_9GrFRhyf9ieDR9o.AFzl6v4__3Sn9O9y
+Passcode: 9YXZ^V$T
+
+
+## Attendees
+- Daniil [@hairyhum](https://www.github.com/hairyhum)
+- Mark [@mlavi](https://www.github.com/mlavi)
+- Abhishek [@abhishekm2610](https://github.com/abhishekm2610)
+- Rohit [@Rohit-BM18](https://github.com/Rohit-BM18)
+- Shikhar [@Shrekster](https://github.com/Shrekster)
+
 ## Agenda
 
 - Release notes improvements:
@@ -10,6 +25,49 @@ Housekeeping:
   - Separate helm and code changes
   - Reference merged PR/issue
   - Release notes validation (copilot?)
+
+## Community
+
+- Kanister CNCF Sandbox Project [Onboarding Tasks](https://github.com/orgs/kanisterio/projects/2/views/2)
+  - Domain transfer, website analytics [Mark]
+
+- Old helm chart versions lifecycle
+  - Archive exists, but will be deleted in the future (we will need to make an announcement about that)
+
+- Kanister slack migration to CNCF [Mark] - DONE
+  - decomission the old slack [Mark] - in progress
+
+- Refresh community meeting event (zoom meeting) [Mark, Daniil]
+
+## Engineering
+
+- Release should push a notice to CNCF Slack instance, X/Twitter.
+  - [Daniil] notify on Slack when the release is created (added to GitHub actions in review). - [Daniil] - make sure github actions changes land
+  - [Team] post release notes in mailing lists
+  - [Team] tweet about release when created: kanisterio account is out of reach, [Mark] we need to create a new one.
+  - [Mark] check other OSS channels to ping (e.g. bluesky, mastodon, LinkedIn?).
+    - FOSS mastodon: closed community.
+    - Main mastodon: [Mark] to sign up.
+
+- Datamover Server (replace kopia) in Kanister
+  - In progress: https://github.com/kanisterio/kanister/pull/3389
+  - Implementation is prototyped in private repo [Daniil] - publish datamover prototype repo
+
+- Blueprints
+  - Move examples to blueprints repo - ON PAUSE [Daniil] - create issue/discussion to discuss blueprints
+
+- Roadmap items - up for grabs
+
+## Triage and Review
+
+- [Security](https://github.com/kanisterio/kanister/issues?q=is%3Aissue+is%3Aopen+label%3Asecurity+)
+- [Github Code Scanning Alerts](https://github.com/kanisterio/kanister/security/code-scanning)
+- [Bugs](https://github.com/kanisterio/kanister/issues)
+  - [Daniil] - answer https://github.com/kanisterio/kanister/issues/3516
+  - [Rohit] - look into https://github.com/kanisterio/kanister/issues/3036
+- [Discussions](https://github.com/kanisterio/kanister/discussions)
+- [Snyk scanning] https://app.snyk.io/org/kanister/reporting https://app.snyk.io/org/kanister/reports/licenses
+  - License scanning found `github.com/golang/freetype` with GPL license
 
 # 2025-07-03
 
