@@ -2,6 +2,72 @@ Housekeeping:
 - Previous year [Kanister Community Meeting Notes](https://github.com/kanisterio/kanister/wiki/2023%E2%80%9024-Community-Meeting-Notes).
 - Copy previous meeting notes to carry forward agenda, topics, and update status; remove previously resolved topics. Start recording!
 
+# 2025-07-31
+
+## Recording
+
+## Attendees
+- Daniil [@hairyhum](https://www.github.com/hairyhum)
+- Mark [@mlavi](https://www.github.com/mlavi)
+- Abhishek [@abhishekm2610](https://github.com/abhishekm2610)
+- Rohit [@Rohit-BM18](https://github.com/Rohit-BM18)
+- Shikhar [@Shrekster](https://github.com/Shrekster)
+- Alka [@alka-infracloud](https://github.com/alka-infracloud)
+
+## Agenda
+
+- Broadcom and bitnami - https://github.com/kanisterio/kanister/issues/3582
+  - Make sure e2e tests work after switching
+  - [Mark] - try to find alternatives
+
+## Community
+
+- Kanister CNCF Sandbox Project [Onboarding Tasks](https://github.com/orgs/kanisterio/projects/2/views/2)
+  - Domain transfer, website analytics [Mark]
+
+- Old helm chart versions lifecycle
+  - Archive exists, but will be deleted in the future (we will need to make an announcement about that)
+
+- Kanister slack migration to CNCF [Mark] - DONE
+  - decomission the old slack [Mark] - in progress
+
+- Refresh community meeting event (zoom meeting) [Mark, Daniil] BLOCKED
+
+- [Mark] in progress:
+  - Blog on cloudpack for data on veeam.kasten.dev
+  - Blog on enterpriseDB
+
+## Engineering
+
+- Release should push a notice to CNCF Slack instance, X/Twitter.
+  - [Daniil] notify on Slack when the release is created (added to GitHub actions in review). - validate during release
+  - [Team] post release notes in mailing lists - see if we can automate that [Daniil]
+
+- Datamover Server (replace kopia) in Kanister
+  - In progress: https://github.com/kanisterio/kanister/pull/3389
+  - Implementation is prototyped in private repo [Daniil] - publish datamover prototype repo
+
+- Blueprints
+  - Move examples to blueprints repo - ON PAUSE, help needed https://github.com/kanisterio/kanister/issues/2212 [Daniil] - assign Varuni to the issue
+
+- Roadmap items - up for grabs
+  - https://github.com/kanisterio/kanister/issues/2254
+  - https://github.com/kanisterio/kanister/issues/2270
+  - https://github.com/kanisterio/kanister/issues/3583
+
+## Triage and Review
+
+- [Security](https://github.com/kanisterio/kanister/issues?q=is%3Aissue+is%3Aopen+label%3Asecurity+)
+- [Github Code Scanning Alerts](https://github.com/kanisterio/kanister/security/code-scanning)
+  - [Daniil] - revert branch protection changes
+- [Bugs](https://github.com/kanisterio/kanister/issues)
+  - [Daniil] - check https://github.com/kanisterio/kanister/issues/3580
+  - [Rohit] - look into https://github.com/kanisterio/kanister/issues/3036
+- [Discussions](https://github.com/kanisterio/kanister/discussions)
+- [Snyk scanning] https://app.snyk.io/org/kanister/reporting https://app.snyk.io/org/kanister/reports/licenses
+  - License scanning found `github.com/golang/freetype` with GPL license [Daniil] - check where does dependency come from
+
+
 # 2025-07-17
 
 ## Recording
