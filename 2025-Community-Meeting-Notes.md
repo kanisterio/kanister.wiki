@@ -66,7 +66,7 @@ Housekeeping:
 - [Discussions](https://github.com/kanisterio/kanister/discussions)
 - [Snyk scanning] https://app.snyk.io/org/kanister/reporting https://app.snyk.io/org/kanister/reports/licenses
   - License scanning found `github.com/golang/freetype` with GPL license [Daniil] - check where does dependency come from
-
+    - Dependency comes from `gonum.org/v1/gonum` which is used in the `metrics` package, we don't use the `freetype` functions in any way. We might replace gonum with some other lib.
 
 # 2025-07-17
 
