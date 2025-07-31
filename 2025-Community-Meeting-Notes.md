@@ -54,7 +54,7 @@ Passcode: 9YXZ^V$T
   - Implementation is prototyped in private repo [Daniil] - publish datamover prototype repo
 
 - Blueprints
-  - Move examples to blueprints repo - ON PAUSE [Daniil] - create issue/discussion to discuss blueprints
+  - Move examples to blueprints repo - ON PAUSE, help needed https://github.com/kanisterio/kanister/issues/2212
 
 - Roadmap items - up for grabs
 
