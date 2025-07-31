@@ -27,7 +27,7 @@ Please join the Kanister community to give feedback on the roadmap
 1. Remove deprecated blockstorage functions: https://github.com/kanisterio/kanister/issues/3424
 1. Track parallel running phases https://github.com/kanisterio/kanister/issues/2270
 1. Track and log events triggered by Blueprint Actions
-1. Improved output parsing for long running operations
+1. Improved output parsing for long running operations https://github.com/kanisterio/kanister/issues/3583
 
 #### Discussion and Issues to be created/qualified:
 1. Research PodRunner in context of 2025 Kubernetes batch/job runner facilities,
