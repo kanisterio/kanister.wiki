@@ -5,6 +5,8 @@ Housekeeping:
 # 2025-08-14
 
 ## Recording
+- https://veeam.zoom.us/rec/share/KIeoAfK4kXcqfqeEedFqB3i5HjlzPzst9p9FfH7IV8wnrOazd3tGfRMVYStvJAS4.5pwMFAeAdmBCBgXQ (Duration: 00:27:13)
+- Passcode: &G^4UN4D
 
 ## Attendees
 - Daniil [@hairyhum](https://www.github.com/hairyhum)
