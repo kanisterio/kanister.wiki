@@ -141,6 +141,9 @@ Housekeeping:
   - https://github.com/kanisterio/kanister/issues/2270
   - https://github.com/kanisterio/kanister/issues/3583
 
+- denisdemo/kanister-to-k10 template CI in public
+  - this might be a recent change, Prasad will ping the author to request cleanup
+
 ## Triage and Review
 
 - [Security](https://github.com/kanisterio/kanister/issues?q=is%3Aissue+is%3Aopen+label%3Asecurity+)
