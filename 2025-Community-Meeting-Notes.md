@@ -2,6 +2,13 @@ Housekeeping:
 - Previous year [Kanister Community Meeting Notes](https://github.com/kanisterio/kanister/wiki/2023%E2%80%9024-Community-Meeting-Notes).
 - Copy previous meeting notes to carry forward agenda, topics, and update status; remove previously resolved topics. Start recording!
 
+Meeting call:
+
+https://veeam.zoom.us/j/96957503449?pwd=LqknYa6UcCUkUxQSh30uBqB63ZR2t3.1
+Meeting ID: 969 5750 3449
+Passcode: 20172017
+
+
 # 2025-08-28
 
 ## Attendees
