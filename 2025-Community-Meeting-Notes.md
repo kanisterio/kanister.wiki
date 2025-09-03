@@ -5,7 +5,9 @@ Housekeeping:
 Meeting call:
 
 https://veeam.zoom.us/j/96957503449?pwd=LqknYa6UcCUkUxQSh30uBqB63ZR2t3.1
+
 Meeting ID: 969 5750 3449
+
 Passcode: 20172017
 
 
