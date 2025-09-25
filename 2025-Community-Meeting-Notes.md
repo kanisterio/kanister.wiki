@@ -18,7 +18,7 @@ Passcode: 20172017
 - Mark [@mlavi](https://www.github.com/mlavi)
 - Shikhar [@Shrekster](https://github.com/Shrekster)
 - Rohit [@Rohit-BM18](https://github.com/Rohit-BM18)
-- Prasad [@sarvaniswapnapriya](https://github.com/sarvaniswapnapriya)
+- Prasad [@PrasadG193](https://github.com/PrasadG193)
 
 ## Agenda
 
