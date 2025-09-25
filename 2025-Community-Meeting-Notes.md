@@ -17,7 +17,7 @@ Passcode: TBD
 
 ## Attendees
 - Shikhar [@Shrekster](https://github.com/Shrekster)
-- Alka [@alka-infracloud]
+- Alka [@alka-infracloud](https://github.com/alka-infracloud)
 - Prasad [@PrasadG193](https://github.com/PrasadG193)
 
 ## Agenda
