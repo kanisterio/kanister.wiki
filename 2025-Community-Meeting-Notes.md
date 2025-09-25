@@ -10,6 +10,92 @@ Meeting ID: 969 5750 3449
 
 Passcode: 20172017
 
+# 2025-09-25
+
+Temporary Meeting link for today: https://veeam.zoom.us/j/97256186230
+Passcode: TBD
+
+## Attendees
+- Shikhar [@Shrekster](https://github.com/Shrekster)
+- Alka [@alka-infracloud]
+- Prasad [@PrasadG193](https://github.com/PrasadG193)
+
+## Agenda
+
+- Shikhar to setup a new meeting series for the Kanister committee meeting as the original host (Mark) is now inactive.
+- Consider Kanister release current week.
+
+## Community
+
+- Broadcom and bitnami - https://github.com/kanisterio/kanister/issues/3582
+  - Current short-term focus: switch to bitnamilegacy https://github.com/kanisterio/kanister/issues/3582#issuecomment-3184809124
+  - - Vlad picked up internal work, PRs already merged switching from "bitnamilegacy" repo.
+  - Prasad highlighted that the temporary switch has been done for a while, no E2E failures since then.
+  - Vlad can help with the next move to find alternatives to bitnamilegacy.
+
+- Mark's alternatives research:
+  - Before we move CI/CD / Operator testing over we'd need to cleanup internal blueprints.
+  - We want to be able to discover the resources of an operator.
+  - Using a CRD to trigger a backup may not be sufficient as most operators do not work that way (do not capture all config/volumes etc) for export.
+  - Leading towards a per operator functions set that Kanister will need to maintain for these operators.
+  - This could extend to generic examples we supply and customers can customize.
+  - Mark will add operators research in his transition doc. [Shikhar to follow-up on the list of operators]
+  - Example PGO operator supports volumes or s3 etc.
+
+- Kanister CNCF Sandbox Project [Onboarding Tasks](https://github.com/orgs/kanisterio/projects/2/views/2)
+  - CNCF did not want to use DocuSign / Wait for legal
+  - Domain transfer [Mark] - in progress
+  - Gaurav is aware, can help with the next move. [Shikhar to follow-up with Gaurav about the domain transfer]
+
+- Old helm chart versions lifecycle
+  - Archive exists, but will be deleted in the future (we will need to make an announcement about that)
+  - Next steps: First announce in github and then drop the S3 links from https://github.com/kanisterio/kanister-charts/blob/main/index.yaml. The announcement can refer to the newer index.yaml using https://github.com/kanisterio/kanister/releases/download/0.116.0/kanister-operator-<version>.tgz format for the link.
+  - Prasad and Shikhar will coordinate to make an announcement and we'll cleanup soon.
+
+- [Mark] in progress:
+  - Blog on cloudpack for data on veeam.kasten.dev - done / handed this offf to Gaurav, pending publish.
+  - Blog on enterpriseDB - in progress / pending comments
+  - Shikhar to follow-u with Gaurav on the blog and mark done.
+
+## Engineering
+
+- Kanister Release Discussion
+  - The release frequency is ad-hoc right now. ~ Once a month.
+  - Skip the release in the current week.
+
+- Release should push a notice to CNCF Slack instance, X/Twitter.
+  - [Team] post release notes in mailing lists - see if we can automate that [Daniil doing it instantaneously]
+  - Daniil is going to be on leave, Prasad is taking over. (QA + Release)
+
+- Datamover Server (replace kopia) in Kanister
+  - In progress: https://github.com/kanisterio/kanister/pull/3389 (design PR)
+  - Implementation is prototyped in https://github.com/kanisterio/datamover (in-progress)
+
+- Blueprints
+  - Move examples to blueprints repo - https://github.com/kanisterio/kanister/issues/2212 - in progress
+  - Varuni is updating E2E (post this we can clean the kanister repo)
+
+- Roadmap items - up for grabs
+  - https://github.com/kanisterio/kanister/issues/2254 (blueprint refactor + E2E tests + running tests with new arch / not new test just env)
+  - https://github.com/kanisterio/kanister/issues/2270
+  - https://github.com/kanisterio/kanister/issues/3583
+
+## Triage and Review
+
+- [Security](https://github.com/kanisterio/kanister/issues?q=is%3Aissue+is%3Aopen+label%3Asecurity+)
+- [Github Code Scanning Alerts](https://github.com/kanisterio/kanister/security/code-scanning) - Alka can check with Julio.
+- [Bugs](https://github.com/kanisterio/kanister/issues)
+  - [Shikhar will help find bandwidth] - take https://github.com/kanisterio/kanister/issues/3603 [high priority]
+  - - Quick investigation reveals that this would require a large refactor. Not starting it until bandwidth clear up / we find a new assignee. ETA ~3-4 months from August 2025.
+  - [Rohit] - look into https://github.com/kanisterio/kanister/issues/3036
+  - - Was able to repro. Tried using copilot to edit, not useful yet. We'll wait for bandwidth to open up as this deserves more time.
+- [Discussions](https://github.com/kanisterio/kanister/discussions)
+- [Snyk scanning] https://app.snyk.io/org/kanister/reporting https://app.snyk.io/org/kanister/reports/licenses
+  - Shikhar will need to fix his access to snyk.
+  - License scanning found `github.com/golang/freetype` with GPL license
+    - Dependency comes from `gonum.org/v1/gonum` which is used in the `metrics` package, we don't use the `freetype` functions in any way. We might replace gonum with some other lib. not an issue [Daniil] - create issue to address that
+      - Daniil pending filing a ticket. This is a warning, we do not use freetype, so low priority.
+
 
 # 2025-08-28
 
