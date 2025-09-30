@@ -10,6 +10,9 @@ Meeting ID: 969 5750 3449
 
 Passcode: 20172017
 
+## Next meeting agenda
+- There is a discussion in slack regarding missing docs such as RBAC settings for tutorial and a list of existing blueprints https://cloud-native.slack.com/archives/C08J4RJC9HA/p1758809232061589
+
 # 2025-09-25
 
 Temporary Meeting link for today: https://veeam.zoom.us/j/97256186230
