@@ -9,6 +9,92 @@ https://teams.microsoft.com/meet/27661616185368?p=4ugDrFJ7xcBuAwT1a0
 ## Next meeting agenda
 - There is a discussion in slack regarding missing docs such as RBAC settings for tutorial and a list of existing blueprints https://cloud-native.slack.com/archives/C08J4RJC9HA/p1758809232061589
 
+# 2025-11-20
+
+## Attendees
+- Rohit [@Rohit-BM18](https://github.com/Rohit-BM18)
+- Alka [@alka-infracloud](https://github.com/alka-infracloud)
+- Prasad [@PrasadG193](https://github.com/PrasadG193)
+
+## Agenda
+
+- Consider Kanister release current week considering the GLIBC issue is fixed.
+
+## Community
+
+- Broadcom and bitnami - https://github.com/kanisterio/kanister/issues/3582
+  - Vlad can help with the next move to find alternatives to bitnamilegacy.
+
+- Mark's alternatives research:
+  - Before we move CI/CD / Operator testing over we'd need to cleanup internal blueprints.
+  - - The blueprints have been moved, the related PR to update the tests (which had to be reverted due to CI breakage), we'll merge it again after fixes.
+  - - https://github.com/kanisterio/kanister/pull/3693
+  - We want to be able to discover the resources of an operator.
+  - Using a CRD to trigger a backup may not be sufficient as most operators do not work that way (do not capture all config/volumes etc) for export.
+  - Leading towards a per operator functions set that Kanister will need to maintain for these operators.
+  - This could extend to generic examples we supply and customers can customize.
+  - Shikhar will add operators research in his transition doc. [Shikhar to follow-up on the list of operators]
+  - Example PGO operator supports volumes or s3 etc. https://github.com/kanisterio/kanister/pull/2448
+
+- Kanister CNCF Sandbox Project [Onboarding Tasks](https://github.com/orgs/kanisterio/projects/2/views/2)
+  - CNCF did not want to use DocuSign / Wait for legal [Shikhar to check with Gaurav]
+  - Domain transfer [Mark] - in progress
+  - Gaurav is aware, can help with the next move. [Shikhar to follow-up with Gaurav about the domain transfer]
+
+- Old helm chart versions lifecycle
+  - Archive exists, but will be deleted in the future (we will need to make an announcement about that)
+  - Next steps: First announce in github and then drop the S3 links from https://github.com/kanisterio/kanister-charts/blob/main/index.yaml. The announcement can refer to the newer index.yaml using https://github.com/kanisterio/kanister/releases/download/0.116.0/kanister-operator-<version>.tgz format for the link.
+  - [Pending] Prasad and Shikhar will coordinate to make an announcement and we'll cleanup soon. Prasad can help with initial draft with the use of AI.
+    - Prasad waiting for review on announcement draft. Need to decide the time window till when we will be supporting older helm chart.
+
+- [Mark] in progress (Shikhar wil pick this u after the domain discussion):
+  - Blog on cloudpack for data on veeam.kasten.dev - done / handed this offf to Gaurav, pending publish.
+  - Blog on enterpriseDB - in progress / pending comments
+  - Shikhar to follow-u with Gaurav on the blog and mark done.
+
+- Respond to the backupData method expiration in CNCF slack [Shikhar]
+  - Daniil/Mark have been owning the discussion but Daniil is out, so Shikhar to catch up with the group.
+  - Scale down the pods accessing pod with copyVolData to make sure noon is acting the volume and then run backup, but this is disruptive to guarantee consistency.
+
+## Engineering
+
+- Kanister Release Discussion
+  - The release frequency is ad-hoc right now. ~ Once a month.
+  - We can cut release this week
+
+- Release should push a notice to CNCF Slack instance, X/Twitter.
+  - [Team] post release notes in mailing lists - see if we can automate that [Daniil doing it instantaneously]
+
+- Datamover Server (replace kopia) in Kanister
+  - In progress: https://github.com/kanisterio/kanister/pull/3389 (design PR)
+  - Implementation is prototyped in https://github.com/kanisterio/datamover (in-progress)
+
+- Roadmap items - up for grabs
+  - https://github.com/kanisterio/kanister/issues/2254 (blueprint refactor + E2E tests + running tests with new arch / not new test just env) - Varuni
+  - https://github.com/kanisterio/kanister/issues/3583 [Prasad to check if Saqib can pick this up]
+
+## Triage and Review
+
+- [Github Code Scanning Alerts](https://github.com/kanisterio/kanister/security/code-scanning)
+  - Need to debug and resolve the issue. Alka to triage the issues
+- [Bugs](https://github.com/kanisterio/kanister/issues)
+  - - take https://github.com/kanisterio/kanister/issues/3603 [high priority, PR in review https://github.com/kanisterio/kanister/pull/3711]
+  - - Quick investigation reveals that this would require a large refactor. Not starting it until bandwidth clear up / we find a new assignee. ETA ~3-4 months from August 2025.
+  - - https://github.com/kanisterio/kanister/issues/3725 - Probably we need to fix reconcile logic for ActionSet CR to update the state after controller restart.
+  - [Rohit] - look into https://github.com/kanisterio/kanister/issues/3036
+  - - PR has been raised to fix the issue: https://github.com/kanisterio/kanister/pull/3630
+  - - Rohit reviewed the PR and it looks good. Need to follow up with author to fix the CI and some tests.
+- [Discussions](https://github.com/kanisterio/kanister/discussions)
+- [Snyk scanning] https://app.snyk.io/org/kanister/reporting https://app.snyk.io/org/kanister/reports/licenses
+  - Shikhar will need to fix his access to snyk.
+  - License scanning found `github.com/golang/freetype` with GPL license
+    - Dependency comes from `gonum.org/v1/gonum` which is used in the `metrics` package, we don't use the `freetype` functions in any way. We might replace gonum with some other lib. not an issue [Daniil] - create issue to address that
+      - Daniil pending filing a ticket. This is a warning, we do not use freetype, so low priority.
+      - Prasad can file the issue since Daniil is on PTO 
+- New Security Advisories
+  - https://github.com/kanisterio/kanister/security/advisories
+
+
 
 # 2025-11-6
 
