@@ -6,9 +6,6 @@ Meeting call:
 
 https://teams.microsoft.com/meet/27661616185368?p=4ugDrFJ7xcBuAwT1a0
 
-## Next meeting agenda
-- There is a discussion in slack regarding missing docs such as RBAC settings for tutorial and a list of existing blueprints https://cloud-native.slack.com/archives/C08J4RJC9HA/p1758809232061589
-
 
 # 2026-01-15
 
